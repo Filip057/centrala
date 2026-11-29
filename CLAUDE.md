@@ -10,27 +10,65 @@ push dělá Filip). Cokoliv tady je, musí přežít výměnu počítače.
 |---|---|
 | `Prehled.md` | **Rozcestník všech aktivních projektů** — 1 řádek = 1 projekt (stav, další krok). Čti jako první. |
 | `Inbox.md` | Rychlé poznámky (i z mobilu). Při zpracování je rozřaď a smaž. |
-| `Projekty/` | 1 soubor = 1 projekt s jasným cílem a koncem. |
+| `Projekty/` | 1 složka = 1 projekt: `Projekty/<Název>/<Název>.md` (karta projektu) + další poznámky projektu. |
 | `Oblasti/` | Dlouhodobé oblasti bez konce (kariéra, PPC, e-commerce, AI…). |
 | `Znalosti/` | Knowledge base — návody, postupy, poznatky z práce. Obecné, znovupoužitelné. |
 | `Archiv/` | Dokončené / zastavené projekty (přesunout sem, nemazat). |
 | `Sablony/` | Šablony poznámek. |
 | `claude/` | Verzovaná konfigurace Clauda (globální CLAUDE.md, skills, agents) — symlinkováno do `~/.claude`. |
 
+## Standard projektu (pevné koleje)
+
+Každý projekt — business i osobní — vypadá stejně. Cíl: kompletní, spolehlivý kontext,
+ze kterého Claude i agenti pracují bez domýšlení.
+
+### Složka projektu
+```
+Projekty/<Název>/
+├── <Název>.md        # karta projektu podle Sablony/projekt.md (povinná)
+├── Zápis YYYY-MM-DD – téma.md   # schůzky, cally (volitelné)
+└── <téma>.md         # podklady, research, nabídky… (volitelné)
+```
+Každá další poznámka ve složce je odkázaná z karty (sekce „Specifické pro projekt").
+
+### Karta projektu
+- **Vždy všechny sekce šablony, ve stejném pořadí.** Nevíme → `❓` a otázka do
+  „Otevřené otázky". Netýká se → `—`. Prázdná sekce = nevyplněná, ne „nic".
+- **Nikdy nedomýšlet.** Co není v kartě, repu ani ve zdroji, neexistuje — zeptej se.
+- „Shrnutí" a „Kde navázat" jsou nahoře: stačí je přečíst pro rychlé navázání.
+- „Rozhodnutí" a „Log" se jen doplňují, nepřepisují.
+- Unikátní věci projektu patří do „Specifické pro projekt" nebo do vlastní poznámky ve složce,
+  ne do nových sekcí mezi standardní.
+
+### Rozdělení kontextu (nic se neopakuje)
+| Kde | Co |
+|---|---|
+| Karta projektu (centrála) | proč, pro koho, cíl, rozsah, lidé, podmínky, rozhodnutí, stav |
+| `CLAUDE.md` v repu | jak technicky: stack, příkazy, konvence, struktura kódu |
+| `TODO.md` v repu | úkoly kódového projektu |
+
+### Založení projektu
+Nový projekt zakládej rozhovorem s Filipem: projdi sekce šablony postupně a ptej se.
+Zapiš jen to, co Filip potvrdil; zbytek jako `❓`.
+
+### Kontrola projektu („zkontroluj projekt")
+Projdi kartu a vypiš: prázdné sekce, `❓` otázky, zastaralé „Kde navázat"
+(starší než poslední práce), nesoulad s `TODO.md`, neodkázané poznámky ve složce.
+
 ## Kde jsou úkoly (zdroj pravdy)
 
-- **Kódový projekt** (má repo): úkoly v `TODO.md` v kořeni repa. Poznámka v `Projekty/`
+- **Kódový projekt** (má repo): úkoly v `TODO.md` v kořeni repa. Karta projektu
   obsahuje jen kontext, odkaz na repo a aktuální stav — úkoly **nekopírovat**.
-- **Projekt bez repa** (konzultace, nápady): úkoly přímo v jeho poznámce v `Projekty/`,
+- **Projekt bez repa** (konzultace, nápady): úkoly přímo v kartě projektu,
   sekce `## Úkoly` s checkboxy `- [ ]`.
 
 ## Pravidla práce
 
-1. **Na začátku práce na projektu** přečti jeho poznámku v `Projekty/` a jeho `TODO.md`.
+1. **Na začátku práce na projektu** přečti jeho kartu v `Projekty/<Název>/` a jeho `TODO.md`.
    Shrň, kde jsme skončili a co je další krok.
 2. **Když spolu vymyslíme plán**, zapiš ho do `TODO.md` / sekce Úkoly hned — ne až na konci.
-3. **Po dokončení kroku** odškrtni úkol a aktualizuj řádek projektu v `Prehled.md`
-   (stav, další krok, datum).
+3. **Po dokončení kroku** odškrtni úkol, aktualizuj „Kde navázat" + „Log" v kartě
+   a řádek projektu v `Prehled.md` (stav, další krok, datum).
 4. **Knowledge base:** když při práci vznikne obecně použitelný poznatek (postup, řešení
    problému, rozhodnutí s důvodem), navrhni Filipovi poznámku do `Znalosti/`. Zapisuj
    až po souhlasu. Projektově specifické věci patří do projektu, ne do Znalostí.
@@ -93,13 +131,17 @@ a po odsouhlasení ji zařaď, prolinkuj a z inboxu odstraň.
 ## Properties podle typu
 
 ```yaml
-# projekt
+# projekt (úplný vzor: Sablony/projekt.md)
 typ: projekt
-status: aktivní | čeká | nápad | pozastaveno | hotovo
-klient: …
+druh: business | osobní
+status: nápad | aktivní | čeká | pozastaveno | hotovo | zrušeno
+priorita: vysoká | střední | nízká
 oblast: "[[…]]"
+klient: …                               # osobní projekt: —
 repo: /home/filip.prudek/Dokumenty/…   # nebo prázdné
 todo: cesta k TODO.md                   # nebo "v této poznámce"
+start: YYYY-MM-DD
+termin: YYYY-MM-DD                      # nebo prázdné
 notion: URL původní stránky             # dokud nepřevedeno
 aktualizovano: YYYY-MM-DD
 

@@ -11,7 +11,11 @@ Pravidla systému: `centrala/CLAUDE.md`. Přehled projektů: `centrala/Prehled.m
   Na začátku práce ho přečti a shrň, kde jsme skončili. Když chybí, navrhni ho založit.
 - Plán, který spolu vymyslíme, zapisuj do `TODO.md` hned. Po dokončení kroku odškrtni.
 - Po dokončení většího kroku aktualizuj i řádek projektu v `centrala/Prehled.md`
-  a sekci „Kde navázat" v `centrala/Projekty/<projekt>.md`.
+  a sekce „Kde navázat" + „Log" v kartě `centrala/Projekty/<Název>/<Název>.md`.
+
+## Kontext bez domýšlení
+Co není v kartě projektu, repu ani ve zdroji, nedomýšlej — zeptej se a chybějící
+informaci zapiš jako `❓` do „Otevřené otázky" karty.
 
 ## Knowledge base
 Když vznikne obecně použitelný poznatek (postup, řešení, rozhodnutí s důvodem),
