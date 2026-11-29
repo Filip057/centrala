@@ -39,13 +39,79 @@ push dělá Filip). Cokoliv tady je, musí přežít výměnu počítače.
 7. **Firemní obsah Mergada sem nepatří** (interní procesy, data klientů Mergada) —
    ten zůstává ve firemních nástrojích (Profitak IS, firemní wiki).
 
-## Frontmatter projektu
+## Metodika poznámek
+
+Syntaxi Obsidianu (wikilinky, embedy, callouty, properties, Bases) řeší skill
+`obsidian-markdown` / `obsidian-bases`. Tady jsou pravidla, **co a jak** psát a linkovat.
+
+### Typy poznámek
+Každá poznámka má property `typ`. Šablony jsou v `Sablony/`.
+
+| typ | Kde | Účel |
+|---|---|---|
+| `projekt` | `Projekty/` | Práce s cílem a koncem |
+| `oblast` | `Oblasti/` | Rozcestník (MOC) oblasti — linkuje na znalosti a projekty |
+| `znalost` | `Znalosti/` | Jeden znovupoužitelný poznatek / postup |
+
+### Atomicita a názvy
+- **1 znalost = 1 téma.** Když poznámka řeší dvě věci, rozděl ji.
+- **Název = výstižné téma**, aby šlo poznat obsah z odkazu: `Google firemní profil – ověření videem`,
+  ne `Poznámky GBP 2`. Názvy poznámek čitelně česky (s diakritikou), složky bez diakritiky.
+- Synonyma a zkratky do `aliases` (např. `GBP`), ať se poznámka najde a dá se na ni odkázat.
+
+### Linkování
+- **Než vytvoříš novou poznámku, hledej existující** (názvy souborů + `aliases`). Rozšíření
+  existující poznámky má přednost před novou.
+- **Linkuj při prvním výskytu pojmu v textu**, ne jen v seznamu na konci. Odkaz má mít kontext:
+  proč tam je.
+- **Žádné sirotky:** každá znalost má aspoň jeden příchozí odkaz (z rozcestníku své oblasti)
+  a property `zdroj` s odkazem na projekt, kde vznikla.
+- Na zatím neexistující poznámku smíš odkázat (`[[Téma]]`) — značí, co stojí za sepsání.
+- Odkazuj, nekopíruj: stejná informace žije na jednom místě, jinde je na ni odkaz nebo embed.
+
+### Rozcestníky (MOC)
+- Každá oblast má poznámku v `Oblasti/` se seznamem svých znalostí a projektů
+  (u každé jeden řádek: k čemu je).
+- Při vytvoření znalosti ji hned přidej do rozcestníku její oblasti.
+
+### Properties a tagy
+- Struktura = složky + linky. Typ a stav = properties. **Tagy střídmě**, jen průřezové stavy
+  (např. `#k-overeni`).
+- Stejný typ poznámky = stejné properties (nad nimi fungují Bases). Hodnoty-odkazy piš jako
+  `"[[Poznámka]]"`.
+
+### Práce se soubory mimo Obsidian (Claude)
+- Claude edituje soubory přímo, ne přes Obsidian → **při přejmenování nebo přesunu poznámky
+  oprav všechny odkazy na ni** (grep `[[Starý název` napříč vaultem), jinak se rozbijí.
+- Rozhodnutí zapisuj s datem a důvodem; historii nepřepisuj, doplňuj.
+- Krátce a věcně. Dlouhé zdroje (zápisy, exporty) shrň a ponech jen podstatné.
+
+### Zpracování inboxu („zpracuj inbox")
+Projdi `Inbox.md`, ke každé položce navrhni, kam patří (projekt / znalost / úkol / smazat),
+a po odsouhlasení ji zařaď, prolinkuj a z inboxu odstraň.
+
+## Properties podle typu
 
 ```yaml
+# projekt
+typ: projekt
 status: aktivní | čeká | nápad | pozastaveno | hotovo
 klient: …
+oblast: "[[…]]"
 repo: /home/filip.prudek/Dokumenty/…   # nebo prázdné
 todo: cesta k TODO.md                   # nebo "v této poznámce"
 notion: URL původní stránky             # dokud nepřevedeno
+aktualizovano: YYYY-MM-DD
+
+# oblast
+typ: oblast
+aktualizovano: YYYY-MM-DD
+
+# znalost
+typ: znalost
+oblast: "[[…]]"
+zdroj: "[[projekt]]"
+aliases: []
+vytvoreno: YYYY-MM-DD
 aktualizovano: YYYY-MM-DD
 ```

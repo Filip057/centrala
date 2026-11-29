@@ -1,6 +1,8 @@
 ---
+typ: projekt
 status: aktivní
 klient:
+oblast:
 repo:
 todo: v této poznámce
 notion:
