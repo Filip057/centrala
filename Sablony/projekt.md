@@ -1,5 +1,6 @@
 ---
 typ: projekt
+nadrazeny:                # podprojekt: "[[Nadřazený projekt]]"
 druh: business | osobní
 status: nápad | aktivní | čeká | pozastaveno | hotovo | zrušeno
 priorita: vysoká | střední | nízká
@@ -41,6 +42,13 @@ aktualizovano: YYYY-MM-DD
 
 **Součástí NENÍ:**
 - …
+
+## Podprojekty
+`—`, nebo tabulka. Status `nápad` = jen řádek, složka podprojektu vzniká až při rozjezdu.
+
+| Podprojekt | Jeden výsledek | Status | Priorita | Závisí na |
+|---|---|---|---|---|
+| [[]] | | nápad | | |
 
 ## Lidé a role
 | Kdo | Role | Co od něj potřebuju / co dodává |

@@ -47,6 +47,37 @@ Každá další poznámka ve složce je odkázaná z karty (sekce „Specifické
 | `CLAUDE.md` v repu | jak technicky: stack, příkazy, konvence, struktura kódu |
 | `TODO.md` v repu | úkoly kódového projektu |
 
+### Podprojekty
+**Pravidlo: 1 projekt = 1 zadání = 1 výsledek.** Řeší-li projekt víc problémů / má víc
+výsledků, rozděl ho na podprojekty.
+
+| Úroveň | Kdy | Kam |
+|---|---|---|
+| Podprojekt | vlastní výsledek, dá se dodat/uzavřít nezávisle na ostatních | podsložka s vlastní kartou |
+| Fáze / milník | kroky k jednomu výsledku, jdou po sobě | v kartě (Kde navázat / Úkoly) |
+| Úkol | konkrétní krok na hodiny–dny | `TODO.md` / Úkoly |
+
+**Test:** dá se to dokončit a předat, i kdybychom ostatní části neudělali? Ano → podprojekt.
+
+Pojistky proti tříštění:
+- **Max. 1 úroveň** (projekt → podprojekty). Potřebuje-li podprojekt další dělení, je to
+  samostatný projekt.
+- **Nadřazená karta** drží společný kontext (klient, lidé, podmínky, přístupy, celkový cíl)
+  a tabulku „Podprojekty"; sama úkoly nemá (`—`).
+- **Karta podprojektu** = stejná šablona, `nadrazeny: "[[…]]"`; sdílené sekce nekopíruj,
+  napiš `→ viz [[Nadřazený]]`.
+- **Nezakládat dopředu:** nápad je jen řádek v tabulce se statusem `nápad`. Složka a karta
+  vzniknou, až se na něm začne pracovat.
+- Široké téma bez jednoho výsledku (např. „marketing") není podprojekt, ale oblast —
+  rozpadne se na konkrétní podprojekty.
+
+```
+Projekty/<Projekt>/
+├── <Projekt>.md                 # nadřazená karta
+└── <Podprojekt>/
+    └── <Podprojekt>.md          # karta podprojektu
+```
+
 ### Založení projektu
 Nový projekt zakládej rozhovorem s Filipem: projdi sekce šablony postupně a ptej se.
 Zapiš jen to, co Filip potvrdil; zbytek jako `❓`.
@@ -133,6 +164,7 @@ a po odsouhlasení ji zařaď, prolinkuj a z inboxu odstraň.
 ```yaml
 # projekt (úplný vzor: Sablony/projekt.md)
 typ: projekt
+nadrazeny: "[[…]]"                 # jen u podprojektu
 druh: business | osobní
 status: nápad | aktivní | čeká | pozastaveno | hotovo | zrušeno
 priorita: vysoká | střední | nízká
