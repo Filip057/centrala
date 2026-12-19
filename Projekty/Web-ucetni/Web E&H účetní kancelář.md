@@ -85,7 +85,7 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 - [ ] ❓ Čas: termíny, kapacita
 - [ ] ❓ Hodnota pro mě (peníze / portfolio / učení…)
 - [x] Vercel: Filipův osobní účet Filip057 (2026-12-19)
-- [ ] ❓ Hosting: zůstat na Vercelu (Pro tarif) / Cloudflare Pages / Wedos? (Hobby nesmí komerčně) — rozhodneme později
+- [ ] ❓ Přesun z Vercel Hobby na Cloudflare Pages „až bude čas" (2026-12-19: zatím zůstává na Vercelu; Hobby nesmí komerčně)
 - [x] Podklady přesunuty do `Podklady/` v centrále (2026-12-19)
 - [ ] ❓ Velké zdrojové fotky (`honza-bgoff.png`, `spolu-bgoff.png`, 52 MB) a `zasilka-*.zip` (11 MB) jsou jen lokálně — zálohovat jinam?
 - [x] 1. report klientce odeslán

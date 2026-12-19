@@ -9,7 +9,7 @@ klient: "[[Eliška (E&H)]]"
 repo:
 todo: v této poznámce
 start: 2026-12-19
-termin: ❓
+termin:                    # co nejdřív (2026-12-19)
 notion:
 aktualizovano: 2026-12-19
 ---
@@ -51,7 +51,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 ## Lidé a role
 | Kdo | Role | Co od něj potřebuju / co dodává |
 |---|---|---|
-| Eliška | ❓ zadává | ❓ |
+| Eliška (E&H Prime Solutions) | zadává a platí | podklady, přístupy, schválení |
 | Handel Reality | ❓ prodej (kontakt na webu info@handelreality.cz) | ❓ |
 | projektydolezel.cz | ❓ (odkaz na webu) | ❓ |
 | předchozí správce / autor .NET webu | předává | předávací protokol, FTP |
@@ -72,6 +72,8 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 ## Rozhodnutí
 | Datum | Rozhodnutí | Proč |
 |---|---|---|
+| 2026-12-19 | Hosting Cloudflare Pages | zdarma i komerčně; nové weby jdou na Cloudflare Pages |
+| 2026-12-19 | Termín: co nejdřív, nejvyšší priorita | pálí nejvíc |
 | 2026-12-19 | Stack Astro (jako web_ucetni a web_ehprimesolutions) | jednotná technologie a správa |
 | 2026-12-19 | Doména a obsah zůstávají, mění se technologie a design | zachovat SEO a historii v Googlu |
 
@@ -82,13 +84,14 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 
 **Filip (víš sám):**
 - [x] `druh` business (placené), `priorita` vysoká (2026-12-19)
-- [ ] ❓ `termin` (do kdy má nový web běžet?)
+- [x] Termín: co nejdřív, nejvíc pálí ze všech projektů (2026-12-19)
 - [x] `oblast` [[Weby]] (2026-12-19)
-- [ ] ❓ Kdo je zadavatel a kdo platí (Eliška / developer / Handel Reality)? Vztah Elišky k projektu?
+- [x] Zadavatel a plátce: Eliška přes E&H Prime Solutions (2026-12-19)
 - [ ] ❓ Peníze: cena přepisu, správa po spuštění
 - [ ] ❓ Čas: kapacita
 - [ ] ❓ Hodnota pro klienta a pro mě
-- [ ] ❓ Hosting: Cloudflare Pages, nebo Vercel? (Vercel Hobby nesmí komerčně) — rozhodneme později
+- [x] Hosting: Cloudflare Pages (2026-12-19)
+- [ ] ❓ Cloudflare účet: tvůj, nebo klientčin?
 - [ ] ❓ Kdo je předchozí správce / autor .NET webu a je s ním kontakt?
 - [ ] ❓ Název repa (návrh `web_novakostelecka`) — založíš na GitHubu?
 
@@ -117,7 +120,8 @@ Postup migrace se zachováním SEO (repo zatím není; po založení přesunout 
 - [ ] Mapa URL: stará → nová (ideálně nové hezké URL + 301 ze starých `/Home/...`)
 - [ ] Zachovat titulky, meta description, texty; doplnit canonical, sitemap.xml, robots.txt, strukturovaná data (dnes chybí)
 - [ ] Řešení ceníku/dostupnosti bytů a formuláře
-- [ ] Rozhodnout hosting
+- [x] Rozhodnout hosting — Cloudflare Pages
+- [ ] DNS: zjistit registrátora/DNS; apex doména na Cloudflare Pages vyžaduje zónu na Cloudflare (MX přepsat 1:1)
 
 **3. Přepnutí**
 - [ ] Nasadit na náhledovou adresu, zkontrolovat všechny staré URL (301 → 200)
@@ -138,5 +142,6 @@ Postup migrace se zachováním SEO (repo zatím není; po založení přesunout 
 - [[Migrace webu se zachováním SEO]] — kandidát na znalost (vznikne z tohoto projektu)
 
 ## Log
+- 2026-12-19: zadavatel E&H Prime, termín co nejdřív, hosting Cloudflare Pages
 - 2026-12-19: kontrola karty — otevřené otázky doplněny
 - 2026-12-19: založeno, první průzkum webu, plán migrace

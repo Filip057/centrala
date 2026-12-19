@@ -17,11 +17,13 @@ Klientka, pro kterou dělám weby jejích firem a projektů. Spolupráce je plac
 ## Firmy / entity
 - E&H účetní kancelář s.r.o. — IČO 09062084 (ARES) → [[Web E&H účetní kancelář]]
 - E&H Prime Solutions → [[Web E&H Prime Solutions]]
-- Nová Kostelecká (developerský projekt, ❓ vztah Elišky) → [[Web Nová Kostelecká]]
+- Nová Kostelecká (developerský projekt, zakázka přes E&H Prime Solutions) → [[Web Nová Kostelecká]]
 
 ## Spolupráce
 - Fakturace / podmínky platné pro všechny projekty: ❓ (sazba, jak a komu se fakturuje)
 - Priorita projektů (2026-12-19): Nová Kostelecká > web účetní > EH Prime Solutions
+- Hosting (2026-12-19): nové weby na Cloudflare Pages; co už běží na Vercelu, zatím zůstává
+- Nová Kostelecká jde přes E&H Prime Solutions (Eliška zadává a platí)
 
 ## Projekty
 ```base
