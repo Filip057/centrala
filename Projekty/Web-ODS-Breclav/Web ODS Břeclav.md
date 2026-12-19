@@ -21,7 +21,7 @@ Web volební kampaně ODS Břeclav do komunálních voleb (9.–10. 10. 2026) na
 Vedlejší projekt, zdarma.
 
 ## Kde navázat
-**Stav:** Web spuštěný, volby proběhly. Poslední commit 2026-09-29. `TODO.md` je ve stavu k 2026-08-13.
+**Stav:** Web spuštěný, volby proběhly. Poslední commit 2026-09-29. Hlavička `TODO.md` uvádí stav k 2026-08-13, ale program (bod 2) je odškrtnutý → TODO je novější, hlavička zastaralá.
 **Další krok:** ❓ rozhodnout, co s webem po volbách (udržovat / archivovat).
 **Blokuje:** —
 
@@ -67,8 +67,19 @@ Vedlejší projekt, zdarma.
 | 2026-12-19 | `TODO.md` se verzuje v gitu (na web nejde díky `.vercelignore`) | přežije výměnu počítače |
 
 ## Otevřené otázky
-- [ ] ❓ Co s webem po volbách? Pokračuje projekt, nebo do Archivu?
-- [ ] ❓ Kontaktní osoba, start
+> [!todo] Doplnit při práci
+> Na začátku práce na projektu projdi tyto otázky a zeptej se na ty, které se práce týkají.
+> Odpověď zapiš na místo `❓` v kartě a otázku odškrtni.
+
+**Filip (víš sám):**
+- [ ] ❓ Co s webem po volbách? Udržovat (nový obsah, newsletter), nebo zmrazit a projekt do `Archiv/`? → určuje `status` a „hotovo, když"
+- [ ] ❓ `druh` (business / osobní — je to zdarma, pro stranu)
+- [ ] ❓ `start` projektu a `oblast` (návrh: „Weby")
+- [ ] ❓ Hodnota pro mě (portfolio / vztahy / ideově…)
+- [ ] ❓ Čas: kolik do toho ještě chceš dávat
+- [ ] ❓ Kontaktní osoba za ODS Břeclav (kdo rozhoduje, kdo dodává obsah)
+- [ ] ❓ Vercel: čí účet, kdo platí doménu a kdo je její držitel
+- [ ] ❓ Pokud web zůstává: GA4 uchovávání dat a newsletter (double opt-in) z `TODO.md` ještě platí?
 
 ## Úkoly
 → `TODO.md` v repu
@@ -80,5 +91,6 @@ Vedlejší projekt, zdarma.
 - [[Migrace z WordPressu – přesměrování starých URL]] — kandidát na znalost (18 starých adres přesměrováno ve `vercel.json`)
 
 ## Log
+- 2026-12-19: kontrola karty — otevřené otázky doplněny
 - 2026-12-19: odkaz na kartu v CLAUDE.md repa
 - 2026-12-19: karta založena v centrále z repa; `TODO.md` přidán do gitu

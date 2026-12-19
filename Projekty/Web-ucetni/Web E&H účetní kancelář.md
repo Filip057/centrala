@@ -24,6 +24,7 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 **Stav:** Web ostrý na Vercelu, Search Console ověřená, hlavní stránka zaindexovaná (2026-11-16). Poslední commit v repu 2026-11-16.
 **Další krok:** viz `TODO.md` — hlavně Google firemní profil (čeká na nové ověřovací video od Honzy) a založení firmy.cz.
 **Blokuje:** Honza — ověřovací video do Google firemního profilu.
+**⚠️ Riziko:** na ostrém webu jsou smyšlené reference (sekce „Co říkají klienti", ověřeno 2026-12-19) → skrýt, dokud nedodají skutečné.
 
 ## Cíl a „hotovo, když"
 - Cíl: ❓ (z TODO: dostat E&H do výsledků Googlu pro „účetní Břeclav" a online po ČR)
@@ -47,7 +48,7 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 | Kdo | Role | Co od něj potřebuju / co dodává |
 |---|---|---|
 | Eliška | klientka, rozhoduje | schvaluje texty a návrhy |
-| Honza (Jan) | společník | ověřovací video do Google profilu, reference |
+| Honza (Jan) | ❓ role ve firmě | ověřovací video do Google profilu, reference |
 
 ## Podmínky
 - Peníze: ❓
@@ -70,9 +71,28 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 | 2026-12-19 | `TODO.md` se verzuje v gitu | přežije výměnu počítače |
 
 ## Otevřené otázky
+> [!todo] Doplnit při práci
+> Na začátku práce na projektu projdi tyto otázky a zeptej se na ty, které se práce týkají.
+> Odpověď zapiš na místo `❓` v kartě a otázku odškrtni.
+
+**Filip (víš sám):**
+- [ ] ❓ `druh` (business / osobní) a `priorita`
+- [ ] ❓ `start` projektu
+- [ ] ❓ `oblast` — do jaké oblasti v `Oblasti/` patří (žádná zatím neexistuje, návrh: „Weby")
+- [ ] ❓ Peníze: sazba / cena, jak a komu se fakturuje, správa po spuštění placená?
+- [ ] ❓ Čas: termíny, kapacita
+- [ ] ❓ Hodnota pro mě (peníze / portfolio / učení…)
+- [ ] ❓ Vercel: čí je to účet (Filipův?)
 - [ ] ❓ Hosting: zůstat na Vercelu (Pro tarif) / Cloudflare Pages / Wedos? (Hobby nesmí komerčně)
 - [ ] ❓ Podklady (`PODKLADY-*`, `REPORT-*`, `content.md`) jsou v repu gitignorované → přesunout do složky projektu v centrále?
-- [ ] ❓ Druh, priorita, start, cíl, peníze (fakturace?)
+- [ ] ❓ Byl 1. report klientce (`REPORT-KLIENT-2026-11-16.txt`) odeslán?
+
+**Na klientku:**
+- [ ] ❓ Cíl a „hotovo, když" — je cílem web + SEO, nebo i průběžná správa / marketing?
+- [ ] ❓ Hodnota pro klienta (co od webu čeká — poptávky, důvěryhodnost…)
+- [ ] ❓ Jaká je role Honzy ve firmě?
+- [ ] ❓ Skutečné reference — dodá Jan, jinak sekci skrýt (teď smyšlené na ostrém webu)
+- [ ] Ostatní otázky na klientku → `TODO.md` (sekce „Čeká na klientku")
 
 ## Úkoly
 → `TODO.md` v repu
@@ -84,5 +104,6 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 - [[Google firemní profil – ověření videem]] — kandidát na znalost (postup je v `TODO.md`)
 
 ## Log
+- 2026-12-19: kontrola karty — otevřené otázky doplněny, nalezeny smyšlené reference na ostrém webu
 - 2026-12-19: v repu založen CLAUDE.md
 - 2026-12-19: karta založena v centrále z repa; `TODO.md` přidán do gitu

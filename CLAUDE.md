@@ -159,7 +159,9 @@ ln -s ~/Dokumenty/centrala/claude/CLAUDE.md ~/.claude/CLAUDE.md
 ## Pravidla práce
 
 1. **Na začátku práce na projektu** přečti jeho kartu v `Projekty/<Název>/` a jeho `TODO.md`.
-   Shrň, kde jsme skončili a co je další krok.
+   Shrň, kde jsme skončili a co je další krok. Projdi „Otevřené otázky" a zeptej se na ty,
+   které se týkají dnešní práce; odpověď zapiš na místo `❓` a otázku odškrtni.
+   Každý `❓` v kartě musí mít svou otázku v „Otevřených otázkách" (dělené na „Filip" a „Na klientku").
 2. **Když spolu vymyslíme plán**, zapiš ho do `TODO.md` / sekce Úkoly hned — ne až na konci.
 3. **Po dokončení kroku** odškrtni úkol, aktualizuj „Kde navázat" + „Log" v kartě
    a řádek projektu v `Prehled.md` (stav, další krok, datum).

@@ -76,13 +76,30 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 | 2026-12-19 | Doména a obsah zůstávají, mění se technologie a design | zachovat SEO a historii v Googlu |
 
 ## Otevřené otázky
+> [!todo] Doplnit při práci
+> Na začátku práce na projektu projdi tyto otázky a zeptej se na ty, které se práce týkají.
+> Odpověď zapiš na místo `❓` v kartě a otázku odškrtni.
+
+**Filip (víš sám):**
+- [ ] ❓ `druh`, `priorita`, `termin` (do kdy má nový web běžet?)
+- [ ] ❓ `oblast` (návrh: „Weby")
+- [ ] ❓ Kdo je zadavatel a kdo platí (Eliška / developer / Handel Reality)? Vztah Elišky k projektu?
+- [ ] ❓ Peníze: cena přepisu, správa po spuštění
+- [ ] ❓ Čas: kapacita
+- [ ] ❓ Hodnota pro klienta a pro mě
 - [ ] ❓ Hosting: Cloudflare Pages, nebo Vercel? (Vercel Hobby nesmí komerčně) — rozhodneme později
-- [ ] ❓ Kdo je zadavatel a kdo platí (Eliška / developer / Handel Reality)?
+- [ ] ❓ Kdo je předchozí správce / autor .NET webu a je s ním kontakt?
+- [ ] ❓ Název repa (návrh `web_novakostelecka`) — založíš na GitHubu?
+
+**Z předávacího protokolu / od klienta:**
 - [ ] ❓ Jak se dnes aktualizují byty (ceny, dostupnost) — má .NET web administraci / databázi? Kdo to bude dělat po přepisu?
 - [ ] ❓ Kam vede kontaktní formulář a co s ním po přepisu?
 - [ ] ❓ Je web v Search Console? Kdo má přístup?
 - [ ] ❓ Kde je doména registrovaná, kdo spravuje DNS, kde běží e-mail (MX)?
+- [ ] ❓ Kde je hosting (u koho, do kdy zaplacený, kdo ho zruší po přepnutí)?
 - [ ] ❓ Měří se něco (analytika)? Na úvodní stránce žádný měřicí kód není.
+- [ ] ❓ Obsah zůstává 1:1, nebo se smí upravovat? Kdo schvaluje nový design?
+- [ ] ❓ Role Handel Reality a projektydolezel.cz (odkazy na webu)
 
 ## Úkoly
 Postup migrace se zachováním SEO (repo zatím není; po založení přesunout do `TODO.md` v repu):
@@ -120,4 +137,5 @@ Postup migrace se zachováním SEO (repo zatím není; po založení přesunout 
 - [[Migrace webu se zachováním SEO]] — kandidát na znalost (vznikne z tohoto projektu)
 
 ## Log
+- 2026-12-19: kontrola karty — otevřené otázky doplněny
 - 2026-12-19: založeno, první průzkum webu, plán migrace
