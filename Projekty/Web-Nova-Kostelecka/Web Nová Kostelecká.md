@@ -22,8 +22,8 @@ stejný stack jako weby pro E&H. Obsah a adresa zůstávají, mění se technolo
 Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako ten samý.
 
 ## Kde navázat
-**Stav:** Založeno 2026-12-19. Proveden první rychlý průzkum ostrého webu (viz Specifické pro projekt).
-**Další krok:** inventura veřejného webu (všechny URL a obsah); Filip později dodá předávací protokol, přístup do Search Console a grafický manuál od Elišky.
+**Stav:** Veřejný web zmapován a zazálohován (2026-12-19) → [[Inventura webu 2026-12-19]].
+**Další krok:** rozhodnout správu bytů a formuláře, pak kostra Astra; Filip dodá předávací protokol, FTP zálohu, Search Console a grafický manuál.
 **Blokuje:** podklady od Filipa (protokol, přístupy).
 
 ## Cíl a „hotovo, když"
@@ -52,7 +52,8 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 | Kdo | Role | Co od něj potřebuju / co dodává |
 |---|---|---|
 | Eliška (E&H Prime Solutions) | zadává a platí | podklady, přístupy, schválení |
-| Handel Reality | ❓ prodej (kontakt na webu info@handelreality.cz) | ❓ |
+| Handel Reality | prodej bytů — na webu jako prodejce uvedena Ing. Eliška Hřebíková | — |
+| Nová Kostelecká s.r.o. (IČO 23722550) | provozovatel webu a správce OÚ podle zásad na webu | ❓ kontaktní osoba |
 | projektydolezel.cz | ❓ (odkaz na webu) | ❓ |
 | předchozí správce / autor .NET webu | předává | předávací protokol, FTP |
 
@@ -66,12 +67,13 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 |---|---|
 | Repo | `~/Dokumenty/web_novakostelecka` (lokálně od 2026-12-19), GitHub `Filip057/web_novakostelecka` ❓ založit |
 | Web / prostředí | https://novakostelecka.cz — ASP.NET MVC na IIS |
-| Hosting, doména, účty | web nově Cloudflare Pages (Filipův účet); dnešní hosting ❓ (FTP přístup máme), registrátor/DNS ❓, Search Console ❓ |
+| Hosting, doména, účty | Nově: Cloudflare Pages (Filipův účet). Dnes: hosting a DNS **AspOne**, e-mail **Forpsi** (`info@novakostelecka.cz`), registrátor ❓, Search Console ❓ |
 | Podklady | `Podklady/` v této složce: předávací protokol (jen výtah bez osobních údajů; originál do `_privatni/`, gitignorované), grafický manuál od Elišky (❓ dodá Filip) |
 
 ## Rozhodnutí
 | Datum | Rozhodnutí | Proč |
 |---|---|---|
+| 2026-12-19 | Nové URL česky a malými písmeny (`/byty/1h1/`), staré `/Home/...` 301 přesměrovat | čitelné URL; přesměrování drží SEO |
 | 2026-12-19 | Hosting Cloudflare Pages | zdarma i komerčně; nové weby jdou na Cloudflare Pages |
 | 2026-12-19 | Termín: co nejdřív, nejvyšší priorita | pálí nejvíc |
 | 2026-12-19 | Stack Astro (jako web_ucetni a web_ehprimesolutions) | jednotná technologie a správa |
@@ -101,16 +103,22 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [ ] ❓ Jak se dnes aktualizují byty (ceny, dostupnost) — má .NET web administraci / databázi? Kdo to bude dělat po přepisu?
 - [ ] ❓ Kam vede kontaktní formulář a co s ním po přepisu?
 - [ ] ❓ Je web v Search Console? Kdo má přístup?
-- [ ] ❓ Kde je doména registrovaná, kdo spravuje DNS, kde běží e-mail (MX)?
-- [ ] ❓ Kde je hosting (u koho, do kdy zaplacený, kdo ho zruší po přepnutí)?
-- [ ] ❓ Měří se něco (analytika)? Na úvodní stránce žádný měřicí kód není.
+- [x] DNS a hosting AspOne, e-mail Forpsi (2026-12-19, z DNS)
+- [ ] ❓ U koho je doména registrovaná a kdo má přístup do DNS u AspOne?
+- [ ] ❓ Hosting AspOne: do kdy zaplacený, kdo platí, kdo ho zruší po přepnutí?
+- [x] Analytika: žádná na celém webu (2026-12-19)
+- [ ] ❓ Chce klientka v novém webu měření (GA4 / Seznam) a cookie lištu?
 - [ ] ❓ Obsah zůstává 1:1, nebo se smí upravovat? Kdo schvaluje nový design?
-- [ ] ❓ Role Handel Reality a projektydolezel.cz (odkazy na webu)
+- [ ] ❓ Role projektydolezel.cz („Projekty Doležel“ v patičce) — developer/architekt?
+- [ ] ❓ 26, nebo 27 bytů? (úvod a patička uvádí 26, seznam 27)
+- [ ] ❓ Správa stavu bytů po přepisu: JSON v repu (mění Filip), nebo jednoduchý CMS pro Elišku?
 
 ## Úkoly
 → `TODO.md` v repu
 
 ## Specifické pro projekt
+
+- [[Inventura webu 2026-12-19]] — kompletní inventura: URL a návrh přesměrování, byty, formuláře, SEO, DNS/e-mail
 
 ### Průzkum ostrého webu (2026-12-19, curl)
 - ASP.NET MVC 5.2 na IIS 10 (`X-AspNetMvc-Version: 5.2`).
@@ -124,6 +132,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [[Migrace webu se zachováním SEO]] — kandidát na znalost (vznikne z tohoto projektu)
 
 ## Log
+- 2026-12-19: zmapován a zazálohován veřejný web (34 stránek, 27 bytů, 67 MB) → [[Inventura webu 2026-12-19]]
 - 2026-12-19: založeno lokální repo `web_novakostelecka`, úkoly přesunuty do `TODO.md`
 - 2026-12-19: zadavatel E&H Prime, termín co nejdřív, hosting Cloudflare Pages
 - 2026-12-19: kontrola karty — otevřené otázky doplněny

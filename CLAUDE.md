@@ -191,6 +191,7 @@ Každá poznámka má property `typ`. Šablony jsou v `Sablony/`.
 | `oblast` | `Oblasti/` | Rozcestník (MOC) oblasti — linkuje na znalosti a projekty |
 | `znalost` | `Znalosti/` | Jeden znovupoužitelný poznatek / postup |
 | `klient` | `Klienti/` | Pro koho pracuju — společný kontext všech jeho projektů |
+| `podklad` | `Projekty/<P>/` | Inventura, research, zápis — poznámka k projektu (`projekt: "[[…]]"`), odkázaná z karty |
 
 **Propojení jako databáze:** projekt má `klient: "[[Klient]]"` (pro koho) a `oblast: "[[Oblast]]"`
 (jaký typ práce). Karta klienta i oblasti obsahuje blok ` ```base ` s filtrem
