@@ -86,6 +86,39 @@ Zapiš jen to, co Filip potvrdil; zbytek jako `❓`.
 Projdi kartu a vypiš: prázdné sekce, `❓` otázky, zastaralé „Kde navázat"
 (starší než poslední práce), nesoulad s `TODO.md`, neodkázané poznámky ve složce.
 
+## Centrální řízení (Claude Desktop) a víc počítačů
+
+**Zdroj pravdy je git, ne session.** Historie sessions v Claude Desktopu je lokální
+na počítači a mezi počítači se nesynchronizuje. Proto musí být všechno, na čem záleží,
+v souborech, které jsou v gitu a na GitHubu:
+
+| Co | Kde | Na GitHubu |
+|---|---|---|
+| Stav, kontext, rozhodnutí projektu | karta v `Projekty/` | repo `centrala` |
+| Úkoly kódového projektu | `TODO.md` v repu projektu (verzovaný) | repo projektu |
+| Technika projektu | `CLAUDE.md` v repu projektu | ❓ často gitignorovaný → řešit |
+| Konfigurace Clauda | `claude/` (symlinky do `~/.claude`) | repo `centrala` |
+| Hesla, FTP, osobní údaje | správce hesel; podklady v `_privatni/` (gitignorované) | **nikdy** |
+
+**Jak se pracuje:**
+- **Hlavní session = centrála** (složka `~/Dokumenty/centrala`). Tady se plánuje, zakládají
+  projekty, aktualizuje `Prehled.md` a karty. Do repa projektů se z ní dá sahat přímo
+  (absolutní cesty).
+- **Větší práce na projektu** (kód webu, marketing) → samostatná session ve složce repa
+  projektu, spuštěná z centrály. Na konci session: `TODO.md` v repu aktualizovaný,
+  „Kde navázat" + „Log" v kartě a řádek v `Prehled.md` aktualizované.
+- **Konec práce na počítači = commit** (centrála i repa) a Filip pushne. Na druhém počítači
+  nejdřív `git pull` ve všech repech.
+- **Názvy:** složka projektu bez diakritiky (`Projekty/Web-Nova-Kostelecka/`), karta
+  s diakritikou (`Web Nová Kostelecká.md`) — wikilinky jdou na název karty.
+
+**Nový počítač:**
+```bash
+git clone git@github.com:Filip057/centrala.git ~/Dokumenty/centrala
+ln -s ~/Dokumenty/centrala/claude/CLAUDE.md ~/.claude/CLAUDE.md
+# repa projektů: viz pole `repo` v kartách → git clone do stejných cest
+```
+
 ## Kde jsou úkoly (zdroj pravdy)
 
 - **Kódový projekt** (má repo): úkoly v `TODO.md` v kořeni repa. Karta projektu

@@ -3,3 +3,6 @@
 .obsidian/cache
 .trash/
 .DS_Store
+
+# Citlivé podklady (osobní údaje, předávací protokoly) — jen lokálně, do gitu nikdy
+_privatni/
