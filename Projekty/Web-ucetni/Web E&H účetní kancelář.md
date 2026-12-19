@@ -60,13 +60,14 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 |---|---|
 | Repo | `~/Dokumenty/web_ucetni`, GitHub `Filip057/web_ucetni` (soukromé) |
 | Web / prostředí | https://www.ehucetnikancelar.cz (Vercel, auto-deploy z `main`) |
-| Hosting, doména, účty | Doména a DNS: Wedos. Hosting: Vercel (Filipův účet ❓). Formulář: Formspree (klientčin). Search Console: Filip. |
-| Podklady | v repu (gitignorované): `PODKLADY-EH.md`, `PODKLADY-FIRMY-CZ.md`, `REPORT-KLIENT-*` |
+| Hosting, doména, účty | Doména a DNS: Wedos. Hosting: Vercel, Filipův osobní účet `Filip057` (Hobby). Formulář: Formspree (klientčin). Search Console: Filip. |
+| Podklady | `Podklady/` v této složce (viz Specifické pro projekt); velké zdrojové fotky a `zasilka-*.zip` jen lokálně v repu |
 
 ## Rozhodnutí
 | Datum | Rozhodnutí | Proč |
 |---|---|---|
 | 2026-11-15 | Hlavní adresa s `www` (varianta B) | jedna adresa = žádná duplicita pro Google (podrobně v `TODO.md`) |
+| 2026-12-19 | Podklady od klientky žijí v centrále, do repa se kopíruje jen to, co web potřebuje | přežijí výměnu počítače, repo zůstane čisté |
 | 2026-12-19 | Reference = jen skutečné recenze z Google profilu, doslovně, bez strukturovaných dat Review | schválila klientka; smyšlené reference jsou klamavé, Google nepovoluje Review schema pro vlastní firmu |
 | 2026-12-19 | Založen technický `CLAUDE.md` v repu (verzovaný, s odkazem na kartu) | hranice centrála × repo |
 | 2026-12-19 | `TODO.md` se verzuje v gitu | přežije výměnu počítače |
@@ -83,10 +84,11 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 - [ ] ❓ Peníze: sazba / cena, jak a komu se fakturuje, správa po spuštění placená?
 - [ ] ❓ Čas: termíny, kapacita
 - [ ] ❓ Hodnota pro mě (peníze / portfolio / učení…)
-- [ ] ❓ Vercel: čí je to účet (Filipův?)
-- [ ] ❓ Hosting: zůstat na Vercelu (Pro tarif) / Cloudflare Pages / Wedos? (Hobby nesmí komerčně)
-- [ ] ❓ Podklady (`PODKLADY-*`, `REPORT-*`, `content.md`) jsou v repu gitignorované → přesunout do složky projektu v centrále?
-- [ ] ❓ Byl 1. report klientce (`REPORT-KLIENT-2026-11-16.txt`) odeslán?
+- [x] Vercel: Filipův osobní účet Filip057 (2026-12-19)
+- [ ] ❓ Hosting: zůstat na Vercelu (Pro tarif) / Cloudflare Pages / Wedos? (Hobby nesmí komerčně) — rozhodneme později
+- [x] Podklady přesunuty do `Podklady/` v centrále (2026-12-19)
+- [ ] ❓ Velké zdrojové fotky (`honza-bgoff.png`, `spolu-bgoff.png`, 52 MB) a `zasilka-*.zip` (11 MB) jsou jen lokálně — zálohovat jinam?
+- [x] 1. report klientce odeslán
 
 **Na klientku:**
 - [ ] ❓ Cíl a „hotovo, když" — je cílem web + SEO, nebo i průběžná správa / marketing?
@@ -99,12 +101,18 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 → `TODO.md` v repu
 
 ## Specifické pro projekt
-—
+Podklady od klientky (původní názvy, odkazuje na ně kód v repu):
+- [[Podklady/content|content.md]] — původní texty webu od klientky
+- [[Podklady/PODKLADY-EH|PODKLADY-EH.md]] — seznam podkladů, které jsme po klientech chtěli
+- [[Podklady/PODKLADY-FIRMY-CZ|PODKLADY-FIRMY-CZ.md]] — podklady pro založení firmy.cz
+- [[Podklady/REPORT-KLIENT-2026-11-16|Report klientce 2026-11-16]] — 1. report (odeslán)
+- `Podklady/new_design/`, `Podklady/eliska_sama.JPG` — vizuál a fotka od klientky
 
 ## Znalosti z projektu
 - [[Google firemní profil – ověření videem]] — kandidát na znalost (postup je v `TODO.md`)
 
 ## Log
+- 2026-12-19: podklady přesunuty do centrály; Vercel = účet Filip057; report odeslán
 - 2026-12-19: smyšlené reference nahrazeny 4 skutečnými recenzemi z Googlu (Halák, Krahulikova, RTB, Krčmářová)
 - 2026-12-19: kontrola karty — otevřené otázky doplněny, nalezeny smyšlené reference na ostrém webu
 - 2026-12-19: v repu založen CLAUDE.md

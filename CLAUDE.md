@@ -28,7 +28,9 @@ ze kterého Claude i agenti pracují bez domýšlení.
 Projekty/<Název>/
 ├── <Název>.md        # karta projektu podle Sablony/projekt.md (povinná)
 ├── Zápis YYYY-MM-DD – téma.md   # schůzky, cally (volitelné)
-└── <téma>.md         # podklady, research, nabídky… (volitelné)
+├── <téma>.md         # research, nabídky… (volitelné)
+└── Podklady/         # surové podklady od klienta (texty, obrázky, PDF) — původní názvy,
+                      # bez úprav; do repa se kopíruje jen to, co web potřebuje
 ```
 Každá další poznámka ve složce je odkázaná z karty (sekce „Specifické pro projekt").
 

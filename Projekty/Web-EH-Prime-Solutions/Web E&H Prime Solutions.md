@@ -64,7 +64,7 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 | Repo | `~/Dokumenty/web_ehprimesolutions`, GitHub `Filip057/web_ehprimesolutions` (soukromé) |
 | Web / prostředí | https://ehprimesolutions.cz (WordPress + dočasná stránka) |
 | Hosting, doména, účty | Wedos (klientčin účet): doména, DNS, hosting, CDN, e-maily |
-| Podklady | v repu (gitignorované): `STRATEGIE.md`, `zadani.md`, `graphics/` |
+| Podklady | `Podklady/` v této složce (viz Specifické pro projekt) |
 
 ## Rozhodnutí
 | Datum | Rozhodnutí | Proč |
@@ -89,7 +89,7 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 - [ ] ❓ Hodnota pro mě
 - [ ] ❓ Máš už FTP přístup k Wedosu? Jsou v GitHubu vložené secrets `FTP_*`?
 - [ ] ❓ Probíhá ještě varianta „upravený WordPress" (staging), nebo se čeká jen na volbu klientky?
-- [ ] ❓ `STRATEGIE.md`, `zadani.md`, `graphics/` jsou v repu gitignorované → přesunout do složky projektu v centrále?
+- [x] Podklady přesunuty do `Podklady/` v centrále (2026-12-19)
 
 **Na klientku:**
 - [ ] ❓ „Hotovo, když" — co musí web splnit, aby byl předaný?
@@ -100,12 +100,17 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 → `TODO.md` v repu
 
 ## Specifické pro projekt
-—
+Podklady od klientky (původní názvy, odkazuje na ně kód v repu):
+- [[Podklady/zadani|zadani.md]] — zadání od Elišky z 2026-11-26 (pozice firmy, struktura)
+- [[Podklady/STRATEGIE|STRATEGIE.md]] — strategie a varianty struktury webu
+- `Podklady/Zadání pro webaře.docx` — původní zadání
+- `Podklady/graphics/` — karusely ze sociálních sítí, nabídka „E&H – sociální sítě.pdf"
 
 ## Znalosti z projektu
 - [[Astro na Wedos přes GitHub Actions a FTPS]] — kandidát na znalost
 
 ## Log
+- 2026-12-19: podklady přesunuty do centrály
 - 2026-12-19: kontrola karty — otevřené otázky doplněny
 - 2026-12-19: CLAUDE.md repa jen technický + odkaz na kartu, verzovaný
 - 2026-12-19: karta založena v centrále z repa; úkoly do `TODO.md`
