@@ -11,7 +11,8 @@ push dělá Filip). Cokoliv tady je, musí přežít výměnu počítače.
 | `Prehled.md` | **Rozcestník všech aktivních projektů** — 1 řádek = 1 projekt (stav, další krok). Čti jako první. |
 | `Inbox.md` | Rychlé poznámky (i z mobilu). Při zpracování je rozřaď a smaž. |
 | `Projekty/` | 1 složka = 1 projekt: `Projekty/<Název>/<Název>.md` (karta projektu) + další poznámky projektu. |
-| `Oblasti/` | Dlouhodobé oblasti bez konce (kariéra, PPC, e-commerce, AI…). |
+| `Klienti/` | 1 soubor = 1 klient (`typ: klient`). Kontakt, firmy, společné podmínky; projekty klienta se vypisují samy (Bases). |
+| `Oblasti/` | Dlouhodobé oblasti bez konce (weby, PPC, e-commerce, AI…). Projekty oblasti se vypisují samy (Bases). |
 | `Znalosti/` | Knowledge base — návody, postupy, poznatky z práce. Obecné, znovupoužitelné. |
 | `Archiv/` | Dokončené / zastavené projekty (přesunout sem, nemazat). |
 | `Sablony/` | Šablony poznámek. |
@@ -186,6 +187,13 @@ Každá poznámka má property `typ`. Šablony jsou v `Sablony/`.
 | `projekt` | `Projekty/` | Práce s cílem a koncem |
 | `oblast` | `Oblasti/` | Rozcestník (MOC) oblasti — linkuje na znalosti a projekty |
 | `znalost` | `Znalosti/` | Jeden znovupoužitelný poznatek / postup |
+| `klient` | `Klienti/` | Pro koho pracuju — společný kontext všech jeho projektů |
+
+**Propojení jako databáze:** projekt má `klient: "[[Klient]]"` (pro koho) a `oblast: "[[Oblast]]"`
+(jaký typ práce). Karta klienta i oblasti obsahuje blok ` ```base ` s filtrem
+`file.hasLink(this.file)` → seznam projektů se aktualizuje sám, ručně se neudržuje.
+Co platí pro všechny projekty klienta (fakturace, lidé, kanál komunikace), patří do karty
+klienta, ne do každého projektu.
 
 ### Atomicita a názvy
 - **1 znalost = 1 téma.** Když poznámka řeší dvě věci, rozděl ji.
@@ -234,12 +242,17 @@ druh: business | osobní
 status: nápad | aktivní | čeká | pozastaveno | hotovo | zrušeno
 priorita: vysoká | střední | nízká
 oblast: "[[…]]"
-klient: …                               # osobní projekt: —
+klient: "[[…]]"                        # karta v Klienti/; osobní projekt: —
 repo: /home/filip.prudek/Dokumenty/…   # nebo prázdné
 todo: cesta k TODO.md                   # nebo "v této poznámce"
 start: YYYY-MM-DD
 termin: YYYY-MM-DD                      # nebo prázdné
 notion: URL původní stránky             # dokud nepřevedeno
+aktualizovano: YYYY-MM-DD
+
+# klient
+typ: klient
+druh: firma | osoba | organizace
 aktualizovano: YYYY-MM-DD
 
 # oblast

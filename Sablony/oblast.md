@@ -11,4 +11,17 @@ Co sem patří a proč mě to zajímá.
 - [[]] — k čemu je
 
 ## Projekty
-- [[]] — co v nich z této oblasti dělám
+```base
+filters:
+  and:
+    - 'typ == "projekt"'
+    - file.hasLink(this.file)
+views:
+  - type: table
+    name: Projekty v oblasti
+    order:
+      - file.name
+      - klient
+      - status
+      - priorita
+```

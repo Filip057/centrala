@@ -4,8 +4,8 @@ nadrazeny:                # podprojekt: "[[Nadřazený projekt]]"
 druh: business | osobní
 status: nápad | aktivní | čeká | pozastaveno | hotovo | zrušeno
 priorita: vysoká | střední | nízká
-oblast: "[[]]"
-klient:
+oblast: "[[]]"            # karta v Oblasti/
+klient: "[[]]"            # karta v Klienti/, osobní projekt: —
 repo:
 todo: v této poznámce
 start: YYYY-MM-DD

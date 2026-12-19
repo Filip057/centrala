@@ -1,11 +1,11 @@
 ---
 typ: projekt
 nadrazeny:
-druh: ❓
+druh: business
 status: čeká
-priorita: ❓
-oblast: "[[]]"
-klient: Eliška (E&H Prime Solutions)
+priorita: nízká
+oblast: "[[Weby]]"
+klient: "[[Eliška (E&H)]]"
 repo: /home/filip.prudek/Dokumenty/web_ehprimesolutions
 todo: /home/filip.prudek/Dokumenty/web_ehprimesolutions/TODO.md
 start: 2026-11-17
@@ -82,8 +82,8 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 > Odpověď zapiš na místo `❓` v kartě a otázku odškrtni.
 
 **Filip (víš sám):**
-- [ ] ❓ `druh` (business / osobní) a `priorita`
-- [ ] ❓ `oblast` (návrh: „Weby")
+- [x] `druh` business (placené), `priorita` nízká — čeká na klientku (2026-12-19)
+- [x] `oblast` [[Weby]] (2026-12-19)
 - [ ] ❓ Peníze: cena / sazba, fakturace
 - [ ] ❓ Čas: termín spuštění, kapacita
 - [ ] ❓ Hodnota pro mě

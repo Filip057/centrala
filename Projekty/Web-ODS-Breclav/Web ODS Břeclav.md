@@ -1,11 +1,11 @@
 ---
 typ: projekt
 nadrazeny:
-druh: ❓
-status: ❓
+druh: business
+status: aktivní
 priorita: nízká
-oblast: "[[]]"
-klient: ODS Břeclav
+oblast: "[[Weby]]"
+klient: "[[ODS Břeclav]]"
 repo: /home/filip.prudek/Dokumenty/ods bv web
 todo: /home/filip.prudek/Dokumenty/ods bv web/TODO.md
 start: ❓
@@ -22,11 +22,12 @@ Vedlejší projekt, zdarma.
 
 ## Kde navázat
 **Stav:** Web spuštěný, volby proběhly. Poslední commit 2026-09-29. Hlavička `TODO.md` uvádí stav k 2026-08-13, ale program (bod 2) je odškrtnutý → TODO je novější, hlavička zastaralá.
-**Další krok:** ❓ rozhodnout, co s webem po volbách (udržovat / archivovat).
+**Další krok:** přestavba z kampaňového na povolební (reprezentační) web místní organizace — plán v `TODO.md`.
 **Blokuje:** —
 
 ## Cíl a „hotovo, když"
-- Cíl: občan rychle najde lidi, program, akce a kontakt
+- Cíl (od 2026-12-19): reprezentační web místní organizace ODS Břeclav — infografiky, články, průběžné budování obsahu, aby byl web do dalších voleb lépe dohledatelný v rámci Břeclavi
+- Původní cíl kampaně (splněno, volby 10/2026): občan rychle najde lidi, program, akce a kontakt
 - Hotovo, když: ❓ (po volbách)
 
 ## Proč
@@ -64,6 +65,7 @@ Vedlejší projekt, zdarma.
 ## Rozhodnutí
 | Datum | Rozhodnutí | Proč |
 |---|---|---|
+| 2026-12-19 | Web po volbách přestavět na povolební reprezentační web, průběžně budovat obsah (infografiky, články) | lepší dohledatelnost v Břeclavi do dalších voleb |
 | 2026-12-19 | `TODO.md` se verzuje v gitu (na web nejde díky `.vercelignore`) | přežije výměnu počítače |
 
 ## Otevřené otázky
@@ -72,9 +74,12 @@ Vedlejší projekt, zdarma.
 > Odpověď zapiš na místo `❓` v kartě a otázku odškrtni.
 
 **Filip (víš sám):**
-- [ ] ❓ Co s webem po volbách? Udržovat (nový obsah, newsletter), nebo zmrazit a projekt do `Archiv/`? → určuje `status` a „hotovo, když"
-- [ ] ❓ `druh` (business / osobní — je to zdarma, pro stranu)
-- [ ] ❓ `start` projektu a `oblast` (návrh: „Weby")
+- [x] Po volbách: přestavět na povolební reprezentační web a budovat obsah do dalších voleb (2026-12-19)
+- [ ] ❓ „Hotovo, když" pro přestavbu (co musí povolební web umět při spuštění?)
+- [ ] ❓ Kdo bude psát články a dodávat data pro infografiky?
+- [x] `druh` business, zdarma (2026-12-19)
+- [x] `oblast` [[Weby]] (2026-12-19)
+- [ ] ❓ `start` projektu
 - [ ] ❓ Hodnota pro mě (portfolio / vztahy / ideově…)
 - [ ] ❓ Čas: kolik do toho ještě chceš dávat
 - [ ] ❓ Kontaktní osoba za ODS Břeclav (kdo rozhoduje, kdo dodává obsah)
@@ -91,6 +96,7 @@ Vedlejší projekt, zdarma.
 - [[Migrace z WordPressu – přesměrování starých URL]] — kandidát na znalost (18 starých adres přesměrováno ve `vercel.json`)
 
 ## Log
+- 2026-12-19: rozhodnuto o přestavbě na povolební web
 - 2026-12-19: kontrola karty — otevřené otázky doplněny
 - 2026-12-19: odkaz na kartu v CLAUDE.md repa
 - 2026-12-19: karta založena v centrále z repa; `TODO.md` přidán do gitu

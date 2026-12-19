@@ -1,11 +1,11 @@
 ---
 typ: projekt
 nadrazeny:
-druh: ❓
+druh: business
 status: aktivní
-priorita: ❓
-oblast: "[[]]"
-klient: Eliška (developerský projekt Nová Kostelecká ❓ upřesnit, kdo je zadavatel/developer)
+priorita: vysoká
+oblast: "[[Weby]]"
+klient: "[[Eliška (E&H)]]"
 repo:
 todo: v této poznámce
 start: 2026-12-19
@@ -81,8 +81,9 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 > Odpověď zapiš na místo `❓` v kartě a otázku odškrtni.
 
 **Filip (víš sám):**
-- [ ] ❓ `druh`, `priorita`, `termin` (do kdy má nový web běžet?)
-- [ ] ❓ `oblast` (návrh: „Weby")
+- [x] `druh` business (placené), `priorita` vysoká (2026-12-19)
+- [ ] ❓ `termin` (do kdy má nový web běžet?)
+- [x] `oblast` [[Weby]] (2026-12-19)
 - [ ] ❓ Kdo je zadavatel a kdo platí (Eliška / developer / Handel Reality)? Vztah Elišky k projektu?
 - [ ] ❓ Peníze: cena přepisu, správa po spuštění
 - [ ] ❓ Čas: kapacita

@@ -1,11 +1,11 @@
 ---
 typ: projekt
 nadrazeny:
-druh: ❓
+druh: business
 status: aktivní
-priorita: ❓
-oblast: "[[]]"
-klient: Eliška (E&H účetní kancelář s.r.o.)
+priorita: střední
+oblast: "[[Weby]]"
+klient: "[[Eliška (E&H)]]"
 repo: /home/filip.prudek/Dokumenty/web_ucetni
 todo: /home/filip.prudek/Dokumenty/web_ucetni/TODO.md
 start: ❓
@@ -77,9 +77,9 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 > Odpověď zapiš na místo `❓` v kartě a otázku odškrtni.
 
 **Filip (víš sám):**
-- [ ] ❓ `druh` (business / osobní) a `priorita`
+- [x] `druh` business (placené), `priorita` střední (2026-12-19)
 - [ ] ❓ `start` projektu
-- [ ] ❓ `oblast` — do jaké oblasti v `Oblasti/` patří (žádná zatím neexistuje, návrh: „Weby")
+- [x] `oblast` [[Weby]] (2026-12-19)
 - [ ] ❓ Peníze: sazba / cena, jak a komu se fakturuje, správa po spuštění placená?
 - [ ] ❓ Čas: termíny, kapacita
 - [ ] ❓ Hodnota pro mě (peníze / portfolio / učení…)
