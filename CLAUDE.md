@@ -100,6 +100,36 @@ v souborech, které jsou v gitu a na GitHubu:
 | Konfigurace Clauda | `claude/` (symlinky do `~/.claude`) | repo `centrala` |
 | Hesla, FTP, osobní údaje | správce hesel; podklady v `_privatni/` (gitignorované) | **nikdy** |
 
+### Hranice: centrála × repo projektu
+**Každý kódový projekt = vlastní složka v `~/Dokumenty/` + vlastní soukromé GitHub repo**,
+ze kterého se nasazuje (Vercel, Cloudflare Pages, Wedos…). Centrála kód nikdy neobsahuje;
+řídí projekty, neprovozuje je.
+
+**Test, kam co patří:** potřebuje to build / nasazení / vývojář v repu, aby web fungoval?
+→ **repo**. Je to o tom, *proč, pro koho, kdy, za kolik, kdo rozhodl*? → **centrála**.
+
+| Patří do repa | Patří do centrály |
+|---|---|
+| kód, obsah webu, obrázky | karta projektu: cíl, klient, lidé, podmínky, rozhodnutí, stav |
+| brand tokeny (barvy, fonty, logo) v kódu | brand jako zadání (co klient chce, odkud podklady) |
+| `CLAUDE.md`: stack, příkazy, konvence, deploy | `Prehled.md`: stav všech projektů na jednom místě |
+| `TODO.md`: technické úkoly | zápisy ze schůzek, nabídky, research, komunikace s klientem |
+| konfigurace nasazení, přesměrování, SEO v kódu | znalosti použitelné napříč projekty (`Znalosti/`) |
+
+Pravidla:
+- **Repo musí jít sestavit samo**, bez centrály (Vercel/Cloudflare centrálu nevidí). Co build
+  potřebuje, se do repa **zkopíruje** (např. barvy z podkladů do `tailwind.config`).
+- **Centrála na repo jen odkazuje** (pole `repo` v kartě, cesty k `TODO.md`), kód ani úkoly
+  nekopíruje.
+- **Každé repo má v `CLAUDE.md` nahoře odkaz na svou kartu v centrále**, ať session v repu
+  ví, odkud si brát kontext.
+- **Session v repu** z centrály čte (karta, `Znalosti/`, pravidla) a zapisuje do ní jen
+  „Kde navázat", „Log", „Rozhodnutí" v kartě a řádek v `Prehled.md`. Nic dalšího.
+- **Session v centrále** smí do repa sahat jen kvůli úkolům a dokumentaci (`TODO.md`,
+  `CLAUDE.md`). Větší změny kódu dělej v samostatné session v repu.
+- Nový kódový projekt: složka `~/Dokumenty/<nazev>` + `git init` + soukromé repo
+  `Filip057/<nazev>` (zakládá Filip) + karta v `Projekty/`.
+
 **Jak se pracuje:**
 - **Hlavní session = centrála** (složka `~/Dokumenty/centrala`). Tady se plánuje, zakládají
   projekty, aktualizuje `Prehled.md` a karty. Do repa projektů se z ní dá sahat přímo
@@ -114,7 +144,7 @@ v souborech, které jsou v gitu a na GitHubu:
 
 **Nový počítač:**
 ```bash
-git clone git@github.com:Filip057/centrala.git ~/Dokumenty/centrala
+git clone https://github.com/Filip057/centrala.git ~/Dokumenty/centrala
 ln -s ~/Dokumenty/centrala/claude/CLAUDE.md ~/.claude/CLAUDE.md
 # repa projektů: viz pole `repo` v kartách → git clone do stejných cest
 ```
