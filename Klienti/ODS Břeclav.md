@@ -19,6 +19,10 @@ Místní organizace ODS v Břeclavi. Spolupráce zdarma.
 ## Spolupráce
 - Zdarma.
 
+## Otevřené otázky
+- [ ] ❓ Kontaktní osoba: kdo rozhoduje a kdo dodává obsah, jak se domlouváme
+
+
 ## Projekty
 ```base
 filters:

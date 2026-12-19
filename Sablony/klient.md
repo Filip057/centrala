@@ -19,6 +19,10 @@ Kdo to je, odkud ho znám, jak spolupracujeme (1–3 věty).
 ## Spolupráce
 - Fakturace / podmínky platné pro všechny projekty klienta: ❓
 
+## Otevřené otázky
+- [ ] ❓ …
+
+
 ## Projekty
 ```base
 filters:

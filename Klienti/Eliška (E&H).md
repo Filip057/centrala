@@ -25,6 +25,12 @@ Klientka, pro kterou dělám weby jejích firem a projektů. Spolupráce je plac
 - Hosting (2026-12-19): nové weby na Cloudflare Pages (Filipův účet); co už běží na Vercelu, zatím zůstává
 - Nová Kostelecká jde přes E&H Prime Solutions (Eliška zadává a platí)
 
+## Otevřené otázky
+- [ ] ❓ Hlavní kanál domluvy (WhatsApp?)
+- [ ] ❓ Fakturace pro všechny projekty: sazba, jak a komu (E&H účetní / E&H Prime) se fakturuje
+- [ ] ❓ Role Honzy ve firmě
+
+
 ## Projekty
 ```base
 filters:
