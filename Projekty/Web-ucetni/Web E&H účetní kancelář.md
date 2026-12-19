@@ -66,11 +66,12 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 | Datum | Rozhodnutí | Proč |
 |---|---|---|
 | 2026-11-15 | Hlavní adresa s `www` (varianta B) | jedna adresa = žádná duplicita pro Google (podrobně v `TODO.md`) |
+| 2026-12-19 | Založen technický `CLAUDE.md` v repu (verzovaný, s odkazem na kartu) | hranice centrála × repo |
 | 2026-12-19 | `TODO.md` se verzuje v gitu | přežije výměnu počítače |
 
 ## Otevřené otázky
 - [ ] ❓ Hosting: zůstat na Vercelu (Pro tarif) / Cloudflare Pages / Wedos? (Hobby nesmí komerčně)
-- [ ] ❓ Podklady a CLAUDE.md jsou v repu gitignorované → kde je zálohovat, aby nezmizely s počítačem?
+- [ ] ❓ Podklady (`PODKLADY-*`, `REPORT-*`, `content.md`) jsou v repu gitignorované → přesunout do složky projektu v centrále?
 - [ ] ❓ Druh, priorita, start, cíl, peníze (fakturace?)
 
 ## Úkoly
@@ -83,4 +84,5 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 - [[Google firemní profil – ověření videem]] — kandidát na znalost (postup je v `TODO.md`)
 
 ## Log
+- 2026-12-19: v repu založen CLAUDE.md
 - 2026-12-19: karta založena v centrále z repa; `TODO.md` přidán do gitu

@@ -80,4 +80,5 @@ Vedlejší projekt, zdarma.
 - [[Migrace z WordPressu – přesměrování starých URL]] — kandidát na znalost (18 starých adres přesměrováno ve `vercel.json`)
 
 ## Log
+- 2026-12-19: odkaz na kartu v CLAUDE.md repa
 - 2026-12-19: karta založena v centrále z repa; `TODO.md` přidán do gitu

@@ -96,7 +96,7 @@ v souborech, které jsou v gitu a na GitHubu:
 |---|---|---|
 | Stav, kontext, rozhodnutí projektu | karta v `Projekty/` | repo `centrala` |
 | Úkoly kódového projektu | `TODO.md` v repu projektu (verzovaný) | repo projektu |
-| Technika projektu | `CLAUDE.md` v repu projektu | ❓ často gitignorovaný → řešit |
+| Technika projektu | `CLAUDE.md` v repu projektu (verzovaný, nahoře odkaz na kartu) | repo projektu |
 | Konfigurace Clauda | `claude/` (symlinky do `~/.claude`) | repo `centrala` |
 | Hesla, FTP, osobní údaje | správce hesel; podklady v `_privatni/` (gitignorované) | **nikdy** |
 

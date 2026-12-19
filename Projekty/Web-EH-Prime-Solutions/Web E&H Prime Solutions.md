@@ -36,6 +36,7 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 ## Rozsah
 **Součástí je:**
 - Web (Astro nebo upravený WP), nasazení na Wedos přes GitHub Actions → FTPS
+- Sekce pro další projekt klientky (podklady chybí: název, popis, odkaz, obrázky)
 
 **Součástí NENÍ:**
 - Změna DNS a MX (e-maily běží na Wedosu)
@@ -47,12 +48,14 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 | Kdo | Role | Co od něj potřebuju / co dodává |
 |---|---|---|
 | Eliška | klientka, rozhoduje | volba varianty, texty, podklady, logo |
-| předchozí správce | — | přihlášení k Wedosu |
+| předchozí správce | — | přihlášení k Wedosu (klientka mu napíše) |
 
 ## Podmínky
 - Peníze: ❓
 - Čas: ❓
-- Omezení: držitelkou domény zůstává klientka; před nasazením zálohovat WP; výčet „reality, financování, marketing, účetnictví" vyjasnit (problém u FÚ)
+- Omezení: účet u Wedosu je klientčin (faktury chodí jí), držitelkou domény zůstává ona, Filip jen spravuje; před nasazením zálohovat WP
+- Omezení: Eliška měla problém u finančního úřadu s výčtem „reality, financování, marketing a účetnictví" → z dočasné stránky odstraněno, v Astro webu ještě je, před spuštěním vyjasnit
+- Omezení: prodej (Handel Reality), financování a účetnictví jen přes partnery, formulace ve 3. osobě; bez cen, bez maklerkazmoravy, bez jména účetní kanceláře
 
 ## Kde co je
 | Co | Kde |
@@ -60,17 +63,21 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 | Repo | `~/Dokumenty/web_ehprimesolutions`, GitHub `Filip057/web_ehprimesolutions` (soukromé) |
 | Web / prostředí | https://ehprimesolutions.cz (WordPress + dočasná stránka) |
 | Hosting, doména, účty | Wedos (klientčin účet): doména, DNS, hosting, CDN, e-maily |
-| Podklady | v repu (gitignorované): `CLAUDE.md`, `STRATEGIE.md`, `zadani.md`, `graphics/` |
+| Podklady | v repu (gitignorované): `STRATEGIE.md`, `zadani.md`, `graphics/` |
 
 ## Rozhodnutí
 | Datum | Rozhodnutí | Proč |
 |---|---|---|
 | 2026-11-17 | Astro statický build, nasazení na Wedos (ne Vercel) | hosting zaplacený, e-maily na něm (podrobně v `CLAUDE.md` repa) |
+| 2026-11-21 | Klientce nabídnuty 2 varianty: upravený WordPress (Filip upravuje sám, přes staging) / Astro | volba na klientce |
+| 2026-11-27 | Struktura podle `zadani.md`: úvod + rozcestník → developeři / firmy a značky; „Bydlení a investice" smazáno | makléřská činnost není předmětem s.r.o. |
+| 2026-11-27 | Produkce „shozena" na dočasnou stránku „Nový web brzy" (rozhodla Eliška) | — |
+| 2026-12-19 | Klientský kontext přesunut z `CLAUDE.md` repa do karty; `CLAUDE.md` se verzuje | hranice centrála × repo |
 | 2026-12-19 | Úkoly přesunuty z `CLAUDE.md` do verzovaného `TODO.md` | `CLAUDE.md` je gitignorovaný → úkoly by se ztratily |
 
 ## Otevřené otázky
 - [ ] ❓ Druh, priorita, peníze
-- [ ] ❓ `CLAUDE.md`, `STRATEGIE.md`, `zadani.md` jsou gitignorované → zálohovat jinak?
+- [ ] ❓ `STRATEGIE.md`, `zadani.md`, `graphics/` jsou v repu gitignorované → přesunout do složky projektu v centrále?
 - [ ] Otázky na klientku → `TODO.md`
 
 ## Úkoly
@@ -83,4 +90,5 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 - [[Astro na Wedos přes GitHub Actions a FTPS]] — kandidát na znalost
 
 ## Log
+- 2026-12-19: CLAUDE.md repa jen technický + odkaz na kartu, verzovaný
 - 2026-12-19: karta založena v centrále z repa; úkoly do `TODO.md`
