@@ -24,7 +24,7 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 **Stav:** Web ostrý na Vercelu, Search Console ověřená, hlavní stránka zaindexovaná (2026-11-16). Poslední commit v repu 2026-11-16.
 **Další krok:** viz `TODO.md` — hlavně Google firemní profil (čeká na nové ověřovací video od Honzy) a založení firmy.cz.
 **Blokuje:** Honza — ověřovací video do Google firemního profilu.
-**⚠️ Riziko:** na ostrém webu jsou smyšlené reference (sekce „Co říkají klienti", ověřeno 2026-12-19) → skrýt, dokud nedodají skutečné.
+**Čeká na push:** skutečné reference z Google recenzí (v `main` 2026-12-19) — do pushnutí je na ostrém webu pořád smyšlené znění.
 
 ## Cíl a „hotovo, když"
 - Cíl: ❓ (z TODO: dostat E&H do výsledků Googlu pro „účetní Břeclav" a online po ČR)
@@ -67,6 +67,7 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 | Datum | Rozhodnutí | Proč |
 |---|---|---|
 | 2026-11-15 | Hlavní adresa s `www` (varianta B) | jedna adresa = žádná duplicita pro Google (podrobně v `TODO.md`) |
+| 2026-12-19 | Reference = jen skutečné recenze z Google profilu, doslovně, bez strukturovaných dat Review | schválila klientka; smyšlené reference jsou klamavé, Google nepovoluje Review schema pro vlastní firmu |
 | 2026-12-19 | Založen technický `CLAUDE.md` v repu (verzovaný, s odkazem na kartu) | hranice centrála × repo |
 | 2026-12-19 | `TODO.md` se verzuje v gitu | přežije výměnu počítače |
 
@@ -91,7 +92,7 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 - [ ] ❓ Cíl a „hotovo, když" — je cílem web + SEO, nebo i průběžná správa / marketing?
 - [ ] ❓ Hodnota pro klienta (co od webu čeká — poptávky, důvěryhodnost…)
 - [ ] ❓ Jaká je role Honzy ve firmě?
-- [ ] ❓ Skutečné reference — dodá Jan, jinak sekci skrýt (teď smyšlené na ostrém webu)
+- [x] Skutečné reference — 4 recenze z Google, schválila klientka (2026-12-19)
 - [ ] Ostatní otázky na klientku → `TODO.md` (sekce „Čeká na klientku")
 
 ## Úkoly
@@ -104,6 +105,7 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 - [[Google firemní profil – ověření videem]] — kandidát na znalost (postup je v `TODO.md`)
 
 ## Log
+- 2026-12-19: smyšlené reference nahrazeny 4 skutečnými recenzemi z Googlu (Halák, Krahulikova, RTB, Krčmářová)
 - 2026-12-19: kontrola karty — otevřené otázky doplněny, nalezeny smyšlené reference na ostrém webu
 - 2026-12-19: v repu založen CLAUDE.md
 - 2026-12-19: karta založena v centrále z repa; `TODO.md` přidán do gitu

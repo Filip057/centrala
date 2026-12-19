@@ -6,3 +6,6 @@
 
 # Citlivé podklady (osobní údaje, předávací protokoly) — jen lokálně, do gitu nikdy
 _privatni/
+
+# Lokální náhledy pro Claude Desktop (cesty jsou per počítač)
+.claude/launch.json

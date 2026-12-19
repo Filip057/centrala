@@ -8,7 +8,7 @@ Aktualizováno: 2026-12-19
 | Projekt | Klient | Stav | Další krok | Úkoly |
 |---|---|---|---|---|
 | [[Web Nová Kostelecká]] | Eliška | založeno 2026-12-19, průzkum webu | předávací protokol + Search Console → inventura URL | v kartě |
-| [[Web E&H účetní kancelář]] | Eliška | web ostrý, SEO a Google profil | ⚠️ skrýt smyšlené reference na webu; Honza: video do Google profilu; firmy.cz | `web_ucetni/TODO.md` |
+| [[Web E&H účetní kancelář]] | Eliška | web ostrý, SEO a Google profil | Filip: push (skutečné reference); Honza: video do Google profilu; firmy.cz | `web_ucetni/TODO.md` |
 
 ## ⏳ Čeká / k rozhodnutí
 
