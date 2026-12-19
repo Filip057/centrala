@@ -22,9 +22,9 @@ stejný stack jako weby pro E&H. Obsah a adresa zůstávají, mění se technolo
 Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako ten samý.
 
 ## Kde navázat
-**Stav:** Veřejný web zmapován a zazálohován (2026-12-19) → [[Inventura webu 2026-12-19]].
-**Další krok:** rozhodnout správu bytů a formuláře, pak kostra Astra; Filip dodá předávací protokol, FTP zálohu, Search Console a grafický manuál.
-**Blokuje:** podklady od Filipa (protokol, přístupy).
+**Stav:** Veřejný web zmapován a zazálohován, předávací protokol a brand manuál zpracované (2026-12-19).
+**Další krok:** převzít ZIP s kódem a přístupy (FTP, /Admin), zazálohovat hosting vč. `App_Data`; rozhodnout správu stavů bytů; pak kostra Astra podle brand manuálu.
+**Blokuje:** přístupy z bodu 9 protokolu (FTP, /Admin, DNS) a ZIP se zdrojovým kódem.
 
 ## Cíl a „hotovo, když"
 - Cíl: stejný web na Astru, hostovaný u nás, stejná doména, SEO zachované nebo lepší
@@ -68,7 +68,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 | Repo | `~/Dokumenty/web_novakostelecka` (lokálně od 2026-12-19), GitHub `Filip057/web_novakostelecka` ❓ založit |
 | Web / prostředí | https://novakostelecka.cz — ASP.NET MVC na IIS |
 | Hosting, doména, účty | Nově: Cloudflare Pages (Filipův účet). Dnes: hosting a DNS **AspOne**, e-mail **Forpsi** (`info@novakostelecka.cz`), registrátor ❓, Search Console ❓ |
-| Podklady | `Podklady/` v této složce: předávací protokol (jen výtah bez osobních údajů; originál do `_privatni/`, gitignorované), grafický manuál od Elišky (❓ dodá Filip) |
+| Podklady | `Podklady/` v této složce: předávací protokol, brand manuál, Lamela v praxi (PDF) — shrnutí viz Specifické pro projekt |
 
 ## Rozhodnutí
 | Datum | Rozhodnutí | Proč |
@@ -94,14 +94,21 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [ ] ❓ Hodnota pro klienta a pro mě
 - [x] Hosting: Cloudflare Pages (2026-12-19)
 - [x] Cloudflare účet: Filipův (2026-12-19)
-- [ ] ❓ Kdo je předchozí správce / autor .NET webu a je s ním kontakt?
+- [ ] ❓ Kdo je předchozí správce / autor .NET webu a je s ním kontakt? (v protokolu nevyplněno)
+- [ ] ❓ Protokol mluví o „spolupráci na úpravách" .NET webu — ví vlastník i předávající, že web nahrazujeme?
+- [ ] ❓ Smlouva o zpracování OÚ a mlčenlivosti s Nová Kostelecká s.r.o. (doporučuje protokol) — uzavřít?
+- [ ] ❓ ZIP se zdrojovým kódem a přístupy z bodu 9 (FTP, /Admin, schránka, hosting, doména) — kdy a jak je dostaneme?
+- [ ] ❓ Statistiky návštěvnosti z `/Admin` — chceme je převzít (srovnání před/po)?
 - [x] Repo `web_novakostelecka` (lokálně založeno 2026-12-19)
 - [ ] ❓ GitHub repo `Filip057/web_novakostelecka` — založíš?
-- [ ] ❓ Grafický manuál od Elišky — dodá Filip (2026-12-19), platí pro nový design?
+- [x] Brand manuál dodán (2026-12-19) → [[Brand manuál – shrnutí]]
+- [ ] ❓ Platí brand manuál (v1.0) pro nový web jako finální, nebo je to ještě návrh? („Lamela v praxi" je označená jako prvotní návrh)
 
 **Z předávacího protokolu / od klienta:**
-- [ ] ❓ Jak se dnes aktualizují byty (ceny, dostupnost) — má .NET web administraci / databázi? Kdo to bude dělat po přepisu?
-- [ ] ❓ Kam vede kontaktní formulář a co s ním po přepisu?
+- [x] Dnes: ceny a stavy mění klient v administraci `/Admin`, data v `App_Data/stavy.json` (protokol)
+- [ ] ❓ Kdo dnes v `/Admin` stavy mění (Eliška / developer)? Po přepisu potřebuje stejnou možnost bez programátora.
+- [x] Formuláře: e-mail přes SMTP schránky info@novakostelecka.cz, příjemci ve `Web.config` (protokol)
+- [ ] ❓ Komu mají chodit poptávky z nového webu (To / Bcc)? Odpověď má jít na odesílatele (dnes nejde).
 - [ ] ❓ Je web v Search Console? Kdo má přístup?
 - [x] DNS a hosting AspOne, e-mail Forpsi (2026-12-19, z DNS)
 - [ ] ❓ U koho je doména registrovaná a kdo má přístup do DNS u AspOne?
@@ -110,7 +117,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [ ] ❓ Chce klientka v novém webu měření (GA4 / Seznam) a cookie lištu?
 - [ ] ❓ Obsah zůstává 1:1, nebo se smí upravovat? Kdo schvaluje nový design?
 - [ ] ❓ Role projektydolezel.cz („Projekty Doležel“ v patičce) — developer/architekt?
-- [ ] ❓ 26, nebo 27 bytů? (úvod a patička uvádí 26, seznam 27)
+- [ ] ❓ 26, nebo 27 bytů? (úvod, patička i brand manuál uvádí 26, seznam 27 — potvrzuje i protokol)
 - [ ] ❓ Správa stavu bytů po přepisu: JSON v repu (mění Filip), nebo jednoduchý CMS pro Elišku?
 
 ## Úkoly
@@ -118,6 +125,8 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 
 ## Specifické pro projekt
 
+- [[Předávací protokol – shrnutí]] — co se předává, technika, otevřené body, dopady na náš postup
+- [[Brand manuál – shrnutí]] — barvy, písma, logo, lamela (zadání pro design)
 - [[Inventura webu 2026-12-19]] — kompletní inventura: URL a návrh přesměrování, byty, formuláře, SEO, DNS/e-mail
 
 ### Průzkum ostrého webu (2026-12-19, curl)
@@ -132,6 +141,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [[Migrace webu se zachováním SEO]] — kandidát na znalost (vznikne z tohoto projektu)
 
 ## Log
+- 2026-12-19: zpracován předávací protokol a brand manuál, PDF v `Podklady/`
 - 2026-12-19: zmapován a zazálohován veřejný web (34 stránek, 27 bytů, 67 MB) → [[Inventura webu 2026-12-19]]
 - 2026-12-19: založeno lokální repo `web_novakostelecka`, úkoly přesunuty do `TODO.md`
 - 2026-12-19: zadavatel E&H Prime, termín co nejdřív, hosting Cloudflare Pages
