@@ -22,7 +22,7 @@ Klientka, pro kterou dělám weby jejích firem a projektů. Spolupráce je plac
 ## Spolupráce
 - Fakturace / podmínky platné pro všechny projekty: ❓ (sazba, jak a komu se fakturuje)
 - Priorita projektů (2026-12-19): Nová Kostelecká > web účetní > EH Prime Solutions
-- Hosting (2026-12-19): nové weby na Cloudflare Pages; co už běží na Vercelu, zatím zůstává
+- Hosting (2026-12-19): nové weby na Cloudflare Pages (Filipův účet); co už běží na Vercelu, zatím zůstává
 - Nová Kostelecká jde přes E&H Prime Solutions (Eliška zadává a platí)
 
 ## Projekty

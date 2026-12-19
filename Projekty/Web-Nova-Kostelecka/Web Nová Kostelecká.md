@@ -6,8 +6,8 @@ status: aktivní
 priorita: vysoká
 oblast: "[[Weby]]"
 klient: "[[Eliška (E&H)]]"
-repo:
-todo: v této poznámce
+repo: /home/filip.prudek/Dokumenty/web_novakostelecka
+todo: /home/filip.prudek/Dokumenty/web_novakostelecka/TODO.md
 start: 2026-12-19
 termin:                    # co nejdřív (2026-12-19)
 notion:
@@ -23,7 +23,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 
 ## Kde navázat
 **Stav:** Založeno 2026-12-19. Proveden první rychlý průzkum ostrého webu (viz Specifické pro projekt).
-**Další krok:** Filip dodá předávací protokol (bez osobních údajů) a přístup do Google Search Console → inventura URL a obsahu.
+**Další krok:** inventura veřejného webu (všechny URL a obsah); Filip později dodá předávací protokol, přístup do Search Console a grafický manuál od Elišky.
 **Blokuje:** podklady od Filipa (protokol, přístupy).
 
 ## Cíl a „hotovo, když"
@@ -64,10 +64,10 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 ## Kde co je
 | Co | Kde |
 |---|---|
-| Repo | ❓ zatím není (návrh: `~/Dokumenty/web_novakostelecka` + soukromý GitHub) |
+| Repo | `~/Dokumenty/web_novakostelecka` (lokálně od 2026-12-19), GitHub `Filip057/web_novakostelecka` ❓ založit |
 | Web / prostředí | https://novakostelecka.cz — ASP.NET MVC na IIS |
-| Hosting, doména, účty | hosting ❓ (FTP přístup máme), registrátor/DNS ❓, Search Console ❓ |
-| Podklady | předávací protokol (PDF) — do `_privatni/` v této složce (gitignorované), nebo jen výtah bez osobních údajů |
+| Hosting, doména, účty | web nově Cloudflare Pages (Filipův účet); dnešní hosting ❓ (FTP přístup máme), registrátor/DNS ❓, Search Console ❓ |
+| Podklady | `Podklady/` v této složce: předávací protokol (jen výtah bez osobních údajů; originál do `_privatni/`, gitignorované), grafický manuál od Elišky (❓ dodá Filip) |
 
 ## Rozhodnutí
 | Datum | Rozhodnutí | Proč |
@@ -91,9 +91,11 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [ ] ❓ Čas: kapacita
 - [ ] ❓ Hodnota pro klienta a pro mě
 - [x] Hosting: Cloudflare Pages (2026-12-19)
-- [ ] ❓ Cloudflare účet: tvůj, nebo klientčin?
+- [x] Cloudflare účet: Filipův (2026-12-19)
 - [ ] ❓ Kdo je předchozí správce / autor .NET webu a je s ním kontakt?
-- [ ] ❓ Název repa (návrh `web_novakostelecka`) — založíš na GitHubu?
+- [x] Repo `web_novakostelecka` (lokálně založeno 2026-12-19)
+- [ ] ❓ GitHub repo `Filip057/web_novakostelecka` — založíš?
+- [ ] ❓ Grafický manuál od Elišky — dodá Filip (2026-12-19), platí pro nový design?
 
 **Z předávacího protokolu / od klienta:**
 - [ ] ❓ Jak se dnes aktualizují byty (ceny, dostupnost) — má .NET web administraci / databázi? Kdo to bude dělat po přepisu?
@@ -106,27 +108,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [ ] ❓ Role Handel Reality a projektydolezel.cz (odkazy na webu)
 
 ## Úkoly
-Postup migrace se zachováním SEO (repo zatím není; po založení přesunout do `TODO.md` v repu):
-
-**1. Inventura (před psaním kódu)**
-- [ ] Filip: předávací protokol (výtah bez osobních údajů) + přístupy do správce hesel
-- [ ] Získat přístup do Search Console (nebo ověřit doménu přes DNS) a stáhnout: indexované stránky, dotazy, odkazy
-- [ ] Zjistit, jak web vypadá v Googlu (`site:novakostelecka.cz`), co je zaindexované
-- [ ] Projít celý web crawlerem → seznam všech URL (včetně detailů bytů pod `/Home/Units`), titulky, popisy, nadpisy, obrázky
-- [ ] Stáhnout obsah a obrázky (FTP + crawl), zálohovat celý současný web
-
-**2. Přepis**
-- [ ] Založit repo (Astro + Tailwind), převzít strukturu z web_ucetni
-- [ ] Mapa URL: stará → nová (ideálně nové hezké URL + 301 ze starých `/Home/...`)
-- [ ] Zachovat titulky, meta description, texty; doplnit canonical, sitemap.xml, robots.txt, strukturovaná data (dnes chybí)
-- [ ] Řešení ceníku/dostupnosti bytů a formuláře
-- [x] Rozhodnout hosting — Cloudflare Pages
-- [ ] DNS: zjistit registrátora/DNS; apex doména na Cloudflare Pages vyžaduje zónu na Cloudflare (MX přepsat 1:1)
-
-**3. Přepnutí**
-- [ ] Nasadit na náhledovou adresu, zkontrolovat všechny staré URL (301 → 200)
-- [ ] Přepnout DNS (MX beze změny), ověřit HTTPS a www/bez www
-- [ ] Search Console: odeslat sitemapu, sledovat chyby 2–4 týdny
+→ `TODO.md` v repu
 
 ## Specifické pro projekt
 
@@ -142,6 +124,7 @@ Postup migrace se zachováním SEO (repo zatím není; po založení přesunout 
 - [[Migrace webu se zachováním SEO]] — kandidát na znalost (vznikne z tohoto projektu)
 
 ## Log
+- 2026-12-19: založeno lokální repo `web_novakostelecka`, úkoly přesunuty do `TODO.md`
 - 2026-12-19: zadavatel E&H Prime, termín co nejdřív, hosting Cloudflare Pages
 - 2026-12-19: kontrola karty — otevřené otázky doplněny
 - 2026-12-19: založeno, první průzkum webu, plán migrace

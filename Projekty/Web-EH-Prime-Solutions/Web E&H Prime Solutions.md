@@ -62,7 +62,7 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 |---|---|
 | Repo | `~/Dokumenty/web_ehprimesolutions`, GitHub `Filip057/web_ehprimesolutions` (soukromé) |
 | Web / prostředí | https://ehprimesolutions.cz (WordPress + dočasná stránka) |
-| Hosting, doména, účty | Web: Cloudflare Pages (❓ čí účet). Wedos (klientčin účet): doména, DNS, hosting (zůstává kvůli e-mailům), CDN, e-maily |
+| Hosting, doména, účty | Web: Cloudflare Pages (Filipův účet). Wedos (klientčin účet): doména, DNS, hosting (zůstává kvůli e-mailům), CDN, e-maily |
 | Podklady | `Podklady/` v této složce (viz Specifické pro projekt) |
 
 ## Rozhodnutí
@@ -90,7 +90,7 @@ z WordPressu do Astra ve stejném vzhledu jako web účetní kanceláře.
 - [ ] ❓ Hodnota pro mě
 - [x] Hosting: Cloudflare Pages, FTP se nepotřebuje (2026-12-19)
 - [x] Varianta WordPress padá, nový web v Astru (2026-12-19)
-- [ ] ❓ Cloudflare účet: tvůj, nebo založit klientce?
+- [x] Cloudflare účet: Filipův (2026-12-19)
 - [ ] ❓ DNS: převést zónu na Cloudflare, nebo jen `www` přes CNAME? (detail v `TODO.md`)
 - [ ] ❓ Jsou e-maily součástí webhostingu u Wedosu? Pokud ano, hosting neprodlužovat ani nerušit bez náhrady pošty.
 - [x] Podklady přesunuty do `Podklady/` v centrále (2026-12-19)

@@ -48,6 +48,8 @@ Vedlejší projekt, zdarma.
 | Kdo | Role | Co od něj potřebuju / co dodává |
 |---|---|---|
 | ❓ | kontakt za ODS Břeclav | |
+| lidé z ODS | autoři článků | články na povolební web |
+| Filip (+ Claude) | správce webu | infografiky, data, úpravy webu |
 
 ## Podmínky
 - Peníze: zdarma
@@ -76,7 +78,7 @@ Vedlejší projekt, zdarma.
 **Filip (víš sám):**
 - [x] Po volbách: přestavět na povolební reprezentační web a budovat obsah do dalších voleb (2026-12-19)
 - [ ] ❓ „Hotovo, když" pro přestavbu (co musí povolební web umět při spuštění?)
-- [ ] ❓ Kdo bude psát články a dodávat data pro infografiky?
+- [x] Obsah: kombinace — infografiky a data Filip (s Claudem), články lidé z ODS (2026-12-19)
 - [x] `druh` business, zdarma (2026-12-19)
 - [x] `oblast` [[Weby]] (2026-12-19)
 - [ ] ❓ `start` projektu

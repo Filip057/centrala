@@ -24,7 +24,7 @@ postavený v Astru. Web běží; teď jde hlavně o SEO a lokální viditelnost 
 **Stav:** Web ostrý na Vercelu, Search Console ověřená, hlavní stránka zaindexovaná (2026-11-16). Poslední commit v repu 2026-11-16.
 **Další krok:** viz `TODO.md` — hlavně Google firemní profil (čeká na nové ověřovací video od Honzy) a založení firmy.cz.
 **Blokuje:** Honza — ověřovací video do Google firemního profilu.
-**Čeká na push:** skutečné reference z Google recenzí (v `main` 2026-12-19) — do pushnutí je na ostrém webu pořád smyšlené znění.
+**Nasazeno:** skutečné reference z Google recenzí (pushnuto 2026-12-19).
 
 ## Cíl a „hotovo, když"
 - Cíl: ❓ (z TODO: dostat E&H do výsledků Googlu pro „účetní Břeclav" a online po ČR)
