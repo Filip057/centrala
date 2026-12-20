@@ -22,9 +22,9 @@ stejný stack jako weby pro E&H. Obsah a adresa zůstávají, mění se technolo
 Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako ten samý.
 
 ## Kde navázat
-**Stav:** Veřejný web zmapován a zazálohován, předávací protokol a brand manuál zpracované (2026-12-19).
-**Další krok:** převzít ZIP s kódem a přístupy (/Admin, schránka, DNS) do správce hesel; Eliška rozhodne správu stavů bytů (přes Filipa vs CMS); pak kostra Astra podle brand manuálu.
-**Blokuje:** přístupy z bodu 9 protokolu (FTP, /Admin, DNS) a ZIP se zdrojovým kódem.
+**Stav:** Web zmapován, záloha hostingu hotová (2026-12-20), sepsaná [[Strategie přepisu]] s riziky a plánem po fázích.
+**Další krok:** fáze 0 (otázky na Elišku: správa stavů, příjemci formulářů, obsah 1:1, schvalování designu) a souběžně fáze 1–2 podle [[Strategie přepisu]]: data bytů, kostra Astra, návrh designu ke schválení.
+**Blokuje:** spuštění blokují přístupy k DNS/registrátorovi a rozhodnutí o správě stavů; samotný vývoj nic neblokuje.
 
 ## Cíl a „hotovo, když"
 - Cíl: stejný web na Astru, hostovaný u nás, stejná doména, SEO zachované nebo lepší
@@ -115,6 +115,8 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [ ] ❓ Chce klientka v novém webu měření (GA4 / Seznam) a cookie lištu?
 - [ ] ❓ Obsah zůstává 1:1, nebo se smí upravovat? Kdo schvaluje nový design?
 - [ ] ❓ Role projektydolezel.cz („Projekty Doležel“ v patičce) — developer/architekt?
+- [ ] ❓ Chybí PDF dispozic pro 4. NP (4H1–4H5) — záměr, nebo dodat?
+- [ ] ❓ Formuláře: stačí služba třetí strany (Formspree, data přes USA), nebo vlastní odesílání (Pages Function + e-mailová služba)? (Filip)
 - [ ] ❓ 26, nebo 27 bytů? (úvod, patička i brand manuál uvádí 26, seznam 27 — potvrzuje i protokol)
 - [ ] ❓ **Eliška:** Stavy a ceny bytů dnes mění klient sám v `/Admin`. Po přepisu: nechat jednoduše přes Filipa (pošle změnu, Filip upraví), nebo udělat CMS, kde to změní sami? (Kdo to dnes v `/Admin` dělá a jak často?)
 - [ ] ❓ **Eliška – potvrdit:** Ví vlastník (Nová Kostelecká s.r.o.) i předávající, že .NET web nahrazujeme novým, ne jen upravujeme? (Filip to psal Elišce, ta to předala dál; protokol ale mluví o „spolupráci na úpravách". Potvrdit ještě jednou, ideálně písemně.)
@@ -124,6 +126,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 
 ## Specifické pro projekt
 
+- [[Strategie přepisu]] — co starý web umí, kde potřebuje server, rizika, plán po fázích
 - [[Předávací protokol – shrnutí]] — co se předává, technika, otevřené body, dopady na náš postup
 - [[Brand manuál – shrnutí]] — barvy, písma, logo, lamela (zadání pro design)
 - [[Inventura webu 2026-12-19]] — kompletní inventura: URL a návrh přesměrování, byty, formuláře, SEO, DNS/e-mail
@@ -140,6 +143,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [[Migrace webu se zachováním SEO]] — kandidát na znalost (vznikne z tohoto projektu)
 
 ## Log
+- 2026-12-20: rozbor zálohy (admin, statistiky, formuláře, zoom karet) a [[Strategie přepisu]] — plán v 9 fázích
 - 2026-12-20: plná záloha hostingu přes FTP (vč. App_Data) v `web_novakostelecka/puvodni-kod/hosting-2026-12-20/`; osobní údaje návštěvníků v ní nejsou, jen hesla (smtp, admin)
 - 2026-12-20: správa stavů bytů (přes Filipa vs CMS) a potvrzení nahrazení webu přesunuty jako otázky na Elišku
 - 2026-12-19: zpracován předávací protokol a brand manuál, PDF v `Podklady/`
