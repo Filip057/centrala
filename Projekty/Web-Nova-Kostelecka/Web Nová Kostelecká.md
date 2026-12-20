@@ -23,7 +23,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 
 ## Kde navázat
 **Stav:** Veřejný web zmapován a zazálohován, předávací protokol a brand manuál zpracované (2026-12-19).
-**Další krok:** převzít ZIP s kódem a přístupy (FTP, /Admin), zazálohovat hosting vč. `App_Data`; Eliška rozhodne správu stavů bytů (přes Filipa vs CMS); pak kostra Astra podle brand manuálu.
+**Další krok:** převzít ZIP s kódem a přístupy (/Admin, schránka, DNS) do správce hesel; Eliška rozhodne správu stavů bytů (přes Filipa vs CMS); pak kostra Astra podle brand manuálu.
 **Blokuje:** přístupy z bodu 9 protokolu (FTP, /Admin, DNS) a ZIP se zdrojovým kódem.
 
 ## Cíl a „hotovo, když"
@@ -140,6 +140,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [[Migrace webu se zachováním SEO]] — kandidát na znalost (vznikne z tohoto projektu)
 
 ## Log
+- 2026-12-20: plná záloha hostingu přes FTP (vč. App_Data) v `web_novakostelecka/puvodni-kod/hosting-2026-12-20/`; osobní údaje návštěvníků v ní nejsou, jen hesla (smtp, admin)
 - 2026-12-20: správa stavů bytů (přes Filipa vs CMS) a potvrzení nahrazení webu přesunuty jako otázky na Elišku
 - 2026-12-19: zpracován předávací protokol a brand manuál, PDF v `Podklady/`
 - 2026-12-19: zmapován a zazálohován veřejný web (34 stránek, 27 bytů, 67 MB) → [[Inventura webu 2026-12-19]]
