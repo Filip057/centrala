@@ -7,6 +7,42 @@ aktualizovano: 2026-12-20
 
 # Strategie přepisu webu Nová Kostelecká (2026-12-20)
 
+> [!important] Změna strategie 2026-12-20: přestylovat stávající .NET web
+> Místo přepisu do Astra měníme jen vizuál stávajícího webu. Kostra (administrace, formuláře,
+> statistiky), URL, hosting AspOne, DNS a e-mail zůstávají. Níže původní analýza přepisu (pro případ,
+> že by se .NET později opustil) — rizika DNS, formulářů a správy stavů tím odpadají.
+
+## Aktuální postup: nový vizuál na stávajícím webu
+**Proč to jde:** šablony `Views/*.cshtml` leží na serveru jako text a IIS je překládá při běhu;
+vzhled je v `css/site.css`. Vzhled, rozložení i texty jdou změnit bez zdrojového kódu C#.
+
+**Repo `web_novakostelecka`:**
+- `www/` — upravitelná kopie ostrého webu: `Views/`, `css/`, `js/`, `images/`, `docs/`, `lib/`.
+  Nikdy `App_Data/`, `Web.config`, `bin/` (hesla, ostrá data, kód).
+- `preview/` — skript, který z HTML vygenerovaného dnešními šablonami (záloha `puvodni-web/html/`)
+  sestaví statický náhled s novým CSS → Vercel (`*.vercel.app`), noindex, formuláře vypnuté.
+- Pravidlo: každá změna HTML struktury v náhledu se zároveň udělá v `.cshtml`, aby náhled = ostrý web.
+
+**Fáze:**
+1. Příprava: `www/`, skript náhledu, GitHub repo + Vercel (Filip)
+2. Nový vizuál: tokeny a písma z brand manuálu, layout, úvod, seznam bytů, detail, ostatní stránky
+3. SEO v šablonách: titulek a popis pro každou stránku i byt (přes `ViewBag`), H1, canonical, `sitemap.xml`, `robots.txt`
+4. Schválení Eliškou na náhledu
+5. Noční nasazení: plná záloha FTP → nahrát jen `Views/`, `css/`, `js/`, písma, obrázky → kontrolní
+   seznam (7 stránek, detaily bytů, `/Admin`, testovací e-mail, mobil) → při chybě nahrát soubory ze zálohy
+
+**Rizika:**
+- Šablony nejdou na Linuxu spustit — překlep v `.cshtml` se projeví až na ostrém webu (500 na dané
+  stránce). Minimalizovat změny struktury, nasazovat po stránkách, mít zálohu po ruce.
+- IIS nemusí posílat `.woff2` (MIME) — ověřit předem testovacím souborem (souhlas Filipa ❓).
+- `Web.config` neměnit (restart aplikace, hesla). `App_Data` nepřepsat (stavy, které Eliška mezitím mění).
+- Logika (odpověď na poptávku zájemci, soft 404, chyba HEAD) bez zdrojáků C# nejde změnit.
+- Vercel Hobby je nekomerční — náhled pro klientku je na hraně (❓ Vercel Pro).
+
+---
+
+# Původní analýza: přepis do Astra (odloženo 2026-12-20)
+
 Vychází z [[Inventura webu 2026-12-19]], [[Předávací protokol – shrnutí]], [[Brand manuál – shrnutí]]
 a z rozboru zálohy hostingu (`web_novakostelecka/puvodni-kod/hosting-2026-12-20/`: šablony
 `Views/`, `js/`, `css/`, struktura `App_Data`; hesla se nečtou).
@@ -95,7 +131,7 @@ Tři věci potřebují server:
 - Potvrdit, že vlastník i předávající vědí o nahrazení webu (❓ na Elišku).
 - Po spuštění `/Admin` zanikne — klientka musí vědět, jak budou stavy měnit dál, **dřív než přepneme**.
 
-## Plán po fázích
+## Plán po fázích (Astro, odloženo)
 
 | Fáze | Obsah | Výstup | Závisí na |
 |---|---|---|---|

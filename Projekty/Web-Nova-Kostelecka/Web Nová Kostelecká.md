@@ -17,19 +17,22 @@ aktualizovano: 2026-12-20
 # Web Nová Kostelecká
 
 ## Shrnutí
-Převzetí a přepis webu https://novakostelecka.cz (prodej bytů v projektu Kostelecká) z .NET do Astra,
-stejný stack jako weby pro E&H. Obsah a adresa zůstávají, mění se technologie, správa a trochu design.
-Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako ten samý.
+Převzetí webu https://novakostelecka.cz (prodej bytů v projektu Kostelecká) a **nový vizuál podle
+brand manuálu na stávajícím .NET webu** (rozhodnuto 2026-12-20, místo přepisu do Astra). Kostra
+(administrace stavů, formuláře, statistiky), URL, hosting AspOne a e-mail zůstávají. Náhled pro Elišku
+na Vercelu (`*.vercel.app`), po schválení noční nasazení přes FTP se zálohou těsně předem.
+Klíčové: **nic nerozbít** a přitom zlepšit SEO (titulky, popisy, H1, sitemap).
 
 ## Kde navázat
-**Stav:** Web zmapován, záloha hostingu hotová (2026-12-20), sepsaná [[Strategie přepisu]] s riziky a plánem po fázích.
-**Další krok:** fáze 0 (otázky na Elišku: správa stavů, příjemci formulářů, obsah 1:1, schvalování designu) a souběžně fáze 1–2 podle [[Strategie přepisu]]: data bytů, kostra Astra, návrh designu ke schválení.
-**Blokuje:** spuštění blokují přístupy k DNS/registrátorovi a rozhodnutí o správě stavů; samotný vývoj nic neblokuje.
+**Stav:** Záloha hostingu hotová, rozhodnuto přestylovat stávající .NET web (2026-12-20); připravuje se náhled na Vercelu → [[Strategie přepisu]].
+**Další krok:** Filip založí GitHub repo `web_novakostelecka` a připojí ho k Vercelu; Claude připraví nový vizuál v náhledu → odkaz Elišce.
+**Blokuje:** náhled na Vercelu blokuje GitHub repo; nasazení blokuje schválení Eliškou.
 
 ## Cíl a „hotovo, když"
-- Cíl: stejný web na Astru, hostovaný u nás, stejná doména, SEO zachované nebo lepší
+- Cíl: nový vizuál podle brand manuálu na stávajícím webu, funkce beze změny, SEO zachované nebo lepší
 - Hotovo, když:
-  - všechny dnešní URL buď fungují stejně, nebo vedou 301 na odpovídající novou stránku
+  - nový vizuál schválený Eliškou je nasazený na novakostelecka.cz, administrace a formuláře fungují
+  - všechny dnešní URL fungují stejně (URL se nemění)
   - Search Console po přepnutí neukazuje nárůst chyb 404 / pokles indexovaných stránek
   - ❓ další podmínky (formulář, správa ceníku/dostupnosti bytů…)
 
@@ -39,11 +42,13 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 
 ## Rozsah
 **Součástí je:**
-- Přepis do Astra, mírná úprava designu, nasazení, přepnutí DNS, 301 přesměrování, SEO
+- Nový vizuál (šablony `Views/`, CSS, písma), náhled na Vercelu, nasazení přes FTP, SEO úpravy v šablonách (titulky, popisy, H1, canonical, sitemap, robots)
+- ~~Přepis do Astra, přepnutí DNS, 301 přesměrování~~ (2026-12-20 odloženo, viz Rozhodnutí)
 
 **Součástí NENÍ:**
 - Změna obsahu (zůstává stejný) — ❓ potvrdit
-- Pošta na doméně — ❓ zjistit, kde běží (MX), a nesahat na ni
+- Pošta na doméně (Forpsi) — nesahat
+- Změny logiky webu (C#) — bez zdrojového kódu nejdou
 
 ## Podprojekty
 —
@@ -67,7 +72,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 |---|---|
 | Repo | `~/Dokumenty/web_novakostelecka` (lokálně od 2026-12-19), GitHub `Filip057/web_novakostelecka` ❓ založit |
 | Web / prostředí | https://novakostelecka.cz — ASP.NET MVC na IIS |
-| Hosting, doména, účty | Nově: Cloudflare Pages (Filipův účet). Dnes: hosting a DNS **AspOne**, e-mail **Forpsi** (`info@novakostelecka.cz`), registrátor ❓, Search Console ❓ |
+| Hosting, doména, účty | Náhled: Vercel (`*.vercel.app`). Ostrý web: hosting a DNS **AspOne**, e-mail **Forpsi** (`info@novakostelecka.cz`), registrátor ❓, Search Console ❓ |
 | Podklady | `Podklady/` v této složce: předávací protokol, brand manuál, Lamela v praxi (PDF) — shrnutí viz Specifické pro projekt |
 
 ## Rozhodnutí
@@ -78,6 +83,10 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 | 2026-12-19 | Termín: co nejdřív, nejvyšší priorita | pálí nejvíc |
 | 2026-12-19 | Stack Astro (jako web_ucetni a web_ehprimesolutions) | jednotná technologie a správa |
 | 2026-12-19 | Doména a obsah zůstávají, mění se technologie a design | zachovat SEO a historii v Googlu |
+| 2026-12-20 | **Místo přepisu do Astra přestylovat stávající .NET web** (šablony `Views/*.cshtml` a CSS jdou upravit bez zdrojáků); ruší rozhodnutí 2026-12-19 o Astru, Cloudflare Pages a nových URL | statický web by musel znovu postavit formuláře, administraci stavů a statistiky a převést DNS (riziko pro e-mail); takhle nejrychleji a nejbezpečněji |
+| 2026-12-20 | Náhled nového vizuálu na Vercelu (`*.vercel.app`, noindex, formuláře vypnuté), schvaluje Eliška | klientka vidí živě, ostrý web se nemění |
+| 2026-12-20 | Nasazení přes FTP v noci; těsně předem plná záloha; nahrávají se jen šablony, CSS, JS, písma, obrázky — nikdy `App_Data`, `Web.config`, `bin/` | bez restartu aplikace a bez přepsání stavů; návrat = nahrát soubory ze zálohy |
+| 2026-12-20 | Hosting ostatních webů: zvážit Vercel Pro (20 $/měs. za všechny projekty) místo Cloudflare Pages | práce s DNS a komplikace dražší než předplatné; ❓ rozhodne Filip |
 
 ## Otevřené otázky
 > [!todo] Doplnit při práci
@@ -99,7 +108,10 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [ ] ❓ ZIP se zdrojovým kódem a přístupy z bodu 9 (FTP, /Admin, schránka, hosting, doména) — kdy a jak je dostaneme?
 - [ ] ❓ Statistiky návštěvnosti z `/Admin` — chceme je převzít (srovnání před/po)?
 - [x] Repo `web_novakostelecka` (lokálně založeno 2026-12-19)
-- [ ] ❓ GitHub repo `Filip057/web_novakostelecka` — založíš?
+- [ ] ❓ GitHub repo `Filip057/web_novakostelecka` — založíš? (blokuje náhled na Vercelu)
+- [ ] ❓ Vercel: náhled na Hobby (nekomerční), nebo rovnou Vercel Pro pro všechny weby?
+- [ ] ❓ Smím na ostrý hosting nahrát testovací soubor písma (`.woff2`), abychom ověřili, že ho IIS posílá?
+- [ ] ❓ Umí tarif AspOne testovací subdoménu (kopie webu pro ověření šablon před nasazením)? Jaký tarif a kolik stojí?
 - [x] Brand manuál dodán (2026-12-19) → [[Brand manuál – shrnutí]]
 - [ ] ❓ Platí brand manuál (v1.0) pro nový web jako finální, nebo je to ještě návrh? („Lamela v praxi" je označená jako prvotní návrh)
 
@@ -116,9 +128,9 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [ ] ❓ Obsah zůstává 1:1, nebo se smí upravovat? Kdo schvaluje nový design?
 - [ ] ❓ Role projektydolezel.cz („Projekty Doležel“ v patičce) — developer/architekt?
 - [ ] ❓ Chybí PDF dispozic pro 4. NP (4H1–4H5) — záměr, nebo dodat?
-- [ ] ❓ Formuláře: stačí služba třetí strany (Formspree, data přes USA), nebo vlastní odesílání (Pages Function + e-mailová služba)? (Filip)
+- [x] Formuláře zůstávají na .NET (rozhodnutí 2026-12-20 přestylovat stávající web)
 - [ ] ❓ 26, nebo 27 bytů? (úvod, patička i brand manuál uvádí 26, seznam 27 — potvrzuje i protokol)
-- [ ] ❓ **Eliška:** Stavy a ceny bytů dnes mění klient sám v `/Admin`. Po přepisu: nechat jednoduše přes Filipa (pošle změnu, Filip upraví), nebo udělat CMS, kde to změní sami? (Kdo to dnes v `/Admin` dělá a jak často?)
+- [x] ~~Správa stavů po přepisu (přes Filipa vs CMS)~~ — odpadá, `/Admin` zůstává (2026-12-20)
 - [ ] ❓ **Eliška – potvrdit:** Ví vlastník (Nová Kostelecká s.r.o.) i předávající, že .NET web nahrazujeme novým, ne jen upravujeme? (Filip to psal Elišce, ta to předala dál; protokol ale mluví o „spolupráci na úpravách". Potvrdit ještě jednou, ideálně písemně.)
 
 ## Úkoly
@@ -126,7 +138,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 
 ## Specifické pro projekt
 
-- [[Strategie přepisu]] — co starý web umí, kde potřebuje server, rizika, plán po fázích
+- [[Strategie přepisu]] — aktuální postup (nový vizuál na .NET, náhled Vercel, nasazení FTP) + původní analýza přepisu do Astra
 - [[Předávací protokol – shrnutí]] — co se předává, technika, otevřené body, dopady na náš postup
 - [[Brand manuál – shrnutí]] — barvy, písma, logo, lamela (zadání pro design)
 - [[Inventura webu 2026-12-19]] — kompletní inventura: URL a návrh přesměrování, byty, formuláře, SEO, DNS/e-mail
@@ -143,6 +155,7 @@ Klíčové: **zachovat (a zlepšit) SEO** — Google musí nový web brát jako 
 - [[Migrace webu se zachováním SEO]] — kandidát na znalost (vznikne z tohoto projektu)
 
 ## Log
+- 2026-12-20: rozhodnuto přestylovat stávající .NET web místo Astra; náhled na Vercelu, nasazení FTP
 - 2026-12-20: rozbor zálohy (admin, statistiky, formuláře, zoom karet) a [[Strategie přepisu]] — plán v 9 fázích
 - 2026-12-20: plná záloha hostingu přes FTP (vč. App_Data) v `web_novakostelecka/puvodni-kod/hosting-2026-12-20/`; osobní údaje návštěvníků v ní nejsou, jen hesla (smtp, admin)
 - 2026-12-20: správa stavů bytů (přes Filipa vs CMS) a potvrzení nahrazení webu přesunuty jako otázky na Elišku
